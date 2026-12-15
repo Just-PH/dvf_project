@@ -1,0 +1,534 @@
+{
+  "cama": {
+    "cv_5km_base": {
+      "all": {
+        "n": 37138.0,
+        "median_ratio": 0.9721901579097272,
+        "mean_ratio": 1.1133623362373999,
+        "mdape_pct": 16.936624472066047,
+        "cod_pct": 35.689006555910304,
+        "prd": 1.317299286670157,
+        "prb": -0.10465873967134603,
+        "r2_log": 0.5971774590219812
+      },
+      "petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9787821633232117,
+        "mean_ratio": 1.288239928982086,
+        "mdape_pct": 29.134962768321788,
+        "cod_pct": 62.32992629948219,
+        "prd": 1.623261589449318,
+        "prb": -0.2019548490139438,
+        "r2_log": 0.579946844997251
+      },
+      "grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9717729128989507,
+        "mean_ratio": 1.0902995898317895,
+        "mdape_pct": 15.905039825465096,
+        "cod_pct": 31.902776163154783,
+        "prd": 1.2521877939561412,
+        "prb": -0.11743887240518029,
+        "r2_log": 0.552866318101914
+      }
+    },
+    "cv_5km_buildability": {
+      "all": {
+        "n": 37138.0,
+        "median_ratio": 0.9736213430441475,
+        "mean_ratio": 1.1076216371670158,
+        "mdape_pct": 16.894814422012495,
+        "cod_pct": 34.5222077456415,
+        "prd": 1.2988326342605692,
+        "prb": -0.10880157340726139,
+        "r2_log": 0.6190275573647194
+      },
+      "petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9542886943491746,
+        "mean_ratio": 1.2591808494836836,
+        "mdape_pct": 27.98675146889979,
+        "cod_pct": 61.891938555022975,
+        "prd": 1.6161477242968953,
+        "prb": -0.20405414244927528,
+        "r2_log": 0.5909645363794487
+      },
+      "grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9757792586333743,
+        "mean_ratio": 1.0874013073618183,
+        "mdape_pct": 15.903189691668862,
+        "cod_pct": 30.736305166498802,
+        "prd": 1.2299160366770499,
+        "prb": -0.12462954412456724,
+        "r2_log": 0.5805746993160479
+      }
+    },
+    "cv_1km_buildability": {
+      "all": {
+        "n": 37138.0,
+        "median_ratio": 0.9735526856069661,
+        "mean_ratio": 1.1059489674960845,
+        "mdape_pct": 15.629812173889757,
+        "cod_pct": 33.36747162790707,
+        "prd": 1.2937040013092553,
+        "prb": -0.1086571847740522,
+        "r2_log": 0.631496751608222
+      },
+      "petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9539947524543926,
+        "mean_ratio": 1.2422016128906392,
+        "mdape_pct": 26.763330290633984,
+        "cod_pct": 59.135847178762226,
+        "prd": 1.5777248230173333,
+        "prb": -0.18650871466775645,
+        "r2_log": 0.6076830777708327
+      },
+      "grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9748654457150341,
+        "mean_ratio": 1.0874504357324748,
+        "mdape_pct": 14.621502419713117,
+        "cod_pct": 29.789250377113564,
+        "prd": 1.2284652013196522,
+        "prb": -0.1304656879467043,
+        "r2_log": 0.5934671035621688
+      }
+    },
+    "temporal_2024_2026_gbdt": {
+      "all": {
+        "n": 3897.0,
+        "median_ratio": 1.0759544281604196,
+        "mean_ratio": 1.2731651309016594,
+        "mdape_pct": 22.99782558122263,
+        "cod_pct": 44.519370000226196,
+        "prd": 1.5414391572649642,
+        "prb": -0.19248027062290615,
+        "r2_log": 0.5857717300431273
+      },
+      "petite_couronne": {
+        "n": 547.0,
+        "median_ratio": 0.9827704115585775,
+        "mean_ratio": 1.4008181420746206,
+        "mdape_pct": 39.81074562536584,
+        "cod_pct": 81.55639134305598,
+        "prd": 2.030997502814406,
+        "prb": -0.38902679829920056,
+        "r2_log": 0.4925369124395914
+      },
+      "grande_couronne": {
+        "n": 3343.0,
+        "median_ratio": 1.0830264119883388,
+        "mean_ratio": 1.2551693618786026,
+        "mdape_pct": 21.251555467084373,
+        "cod_pct": 39.4853077586359,
+        "prd": 1.4187613642266894,
+        "prb": -0.18044452435760291,
+        "r2_log": 0.5647008572773504
+      },
+      "clean_residential_tab": {
+        "n": 3033.0,
+        "median_ratio": 1.0820748448004092,
+        "mean_ratio": 1.205647801541935,
+        "mdape_pct": 19.19110123990927,
+        "cod_pct": 32.61185262313254,
+        "prd": 1.243337827837887,
+        "prb": -0.2076744018140727,
+        "r2_log": 0.4933389189119909
+      }
+    },
+    "temporal_2024_2026_m3_joint": {
+      "all": {
+        "n": 3897.0,
+        "median_ratio": 1.0392783489237922,
+        "mean_ratio": 1.2522373165075944,
+        "mdape_pct": 22.127926361575444,
+        "cod_pct": 47.41136477688695,
+        "prd": 1.6096981262052281,
+        "prb": -0.17714120201647449,
+        "r2_log": 0.5506502433755844
+      },
+      "petite_couronne": {
+        "n": 547.0,
+        "median_ratio": 0.9272161505331082,
+        "mean_ratio": 1.38740109039508,
+        "mdape_pct": 42.50892052334906,
+        "cod_pct": 89.32633852649477,
+        "prd": 2.2322859011481784,
+        "prb": -0.45210521516386826,
+        "r2_log": 0.4096166159767032
+      },
+      "grande_couronne": {
+        "n": 3343.0,
+        "median_ratio": 1.0461823625727704,
+        "mean_ratio": 1.2295495341680351,
+        "mdape_pct": 20.42276174727613,
+        "cod_pct": 41.62964875836819,
+        "prd": 1.4654009621221202,
+        "prb": -0.16891384368169748,
+        "r2_log": 0.540948130730651
+      },
+      "clean_residential_tab": {
+        "n": 3033.0,
+        "median_ratio": 1.043680189269217,
+        "mean_ratio": 1.1879501880678989,
+        "mdape_pct": 18.591169312939538,
+        "cod_pct": 35.407614650796106,
+        "prd": 1.2376265884244224,
+        "prb": -0.18252957449598928,
+        "r2_log": 0.4620699595223161
+      }
+    }
+  },
+  "apartments": {
+    "n_appts": 1162272,
+    "alpha_hab_by_ring": {
+      "paris": 0.57991513437058,
+      "petite_couronne": 0.6033182503770739,
+      "grande_couronne": 0.6016518424396442
+    },
+    "c_coll_free_2020": 1200.0,
+    "paris_land_share_med_pct": 77.65753013955948,
+    "paris_psol_med_eur_m2": 21641.73465324093,
+    "building_coefficients": {
+      "log_sb_rel": -0.16071974791897792,
+      "surf_par_piece": -0.013259309539911494,
+      "log_nb_niveau": -0.04704238065743362,
+      "has_dependance": 0.031027533331647834,
+      "period_pre_1914": -0.2722089741088734,
+      "period_1914_1944": -0.24262380764493843,
+      "period_1945_1960": -0.3402774384949367,
+      "period_1961_1974": -0.35099567812055005,
+      "period_1975_1989": -0.2493981129967559,
+      "period_2005_2014": -0.004114474617319261,
+      "period_post_2015": 0.03733886218710513,
+      "period_missing": -0.2546390702051945,
+      "mat_pierre": 0.049048354840946384,
+      "mat_brique": 0.0018669314411180996,
+      "mat_meuliere": 0.02125479556063362,
+      "bati_patrimonial": 0.06337806085431275,
+      "dpe_A": 0.05279176847456875,
+      "dpe_B": 0.012949214896549896,
+      "dpe_C": 0.0010902721532261414,
+      "dpe_E": -0.031142194394794355,
+      "dpe_F": -0.02722506711924165,
+      "dpe_G": -0.07120901939094736,
+      "dpe_MISSING": 0.05235535874676211
+    }
+  },
+  "continuity": {
+    "n_mixed_cells_1km": 2065,
+    "log_corr_raw": 0.8029244939845259,
+    "log_corr_far_adj": 0.9203429348196421,
+    "zoning_density_elasticity_eta": 0.8635629253609294,
+    "residual_log_intercept": -0.5663540300253733,
+    "med_ratio_p_sol_all": 1.5271719638225874,
+    "med_ratio_far_all": 3.117517445257955,
+    "med_ratio_after_far_adj_all": 0.5418073445239934,
+    "by_ring": {
+      "paris": {
+        "n_cells": 25,
+        "med_p_sol_maison": 2204.7477686341363,
+        "med_p_sol_appart": 20563.90517446639,
+        "med_cf_appart": 7284.244044021361,
+        "med_far_maison": 1.0808823529411764,
+        "med_far_appart": 2.9225925925925926,
+        "med_ratio_p_sol": 9.799422355919408,
+        "med_ratio_far": 2.778090886011678,
+        "med_ratio_after_far_adj": 4.008087090346613
+      },
+      "petite_couronne": {
+        "n_cells": 535,
+        "med_p_sol_maison": 791.8743040700807,
+        "med_p_sol_appart": 2068.0116232267615,
+        "med_cf_appart": 1928.6948995296457,
+        "med_far_maison": 0.2937853107344633,
+        "med_far_appart": 1.143791697849882,
+        "med_ratio_p_sol": 2.5961171531122447,
+        "med_ratio_far": 3.4380926091271635,
+        "med_ratio_after_far_adj": 0.813462131526095
+      },
+      "grande_couronne": {
+        "n_cells": 1505,
+        "med_p_sol_maison": 366.0318929009919,
+        "med_p_sol_appart": 452.2750855209257,
+        "med_cf_appart": 679.9722405129638,
+        "med_far_maison": 0.2146496377931129,
+        "med_far_appart": 0.6831659630282412,
+        "med_ratio_p_sol": 1.2997161795759524,
+        "med_ratio_far": 2.9904905034883034,
+        "med_ratio_after_far_adj": 0.47962373592113344
+      }
+    }
+  },
+  "lvt_simulation": {
+    "idf_totals": {
+      "n_parcelles": 1536767,
+      "n_logements": 5950901,
+      "val_totale_md_eur": 2275.093470461329,
+      "val_foncier_md_eur": 1324.8133106973062,
+      "val_bati_md_eur": 950.2801597640232,
+      "aggregate_land_share_pct": 58.23115963796727,
+      "target_revenue_md_eur": 10.0,
+      "tau_uniform_prop_pct": 0.4395423805586442,
+      "tau_static_pct": 0.7548233339183896,
+      "tau_post_cap_empirical_pct": 0.7860151923398575,
+      "tau_post_cap_perpetuity_pct": 0.9623721858620171
+    },
+    "by_dep": [
+      {
+        "dep": "75",
+        "n_parcelles": 61569,
+        "n_logements": 1378746,
+        "val_totale_md_eur": 817.9402918722976,
+        "val_foncier_md_eur": 635.7671695011519,
+        "land_share_pct": 77.72782143374496,
+        "p_sol_med_eur_m2": 20807.39171340211,
+        "lvt_vs_prop_shift_pct": 33.48149327094232,
+        "lvt_par_log_eur": 3480.6403389653883
+      },
+      {
+        "dep": "92",
+        "n_parcelles": 103089,
+        "n_logements": 822078,
+        "val_totale_md_eur": 347.086929582747,
+        "val_foncier_md_eur": 225.83412090713236,
+        "land_share_pct": 65.06557915580989,
+        "p_sol_med_eur_m2": 2206.0368905372347,
+        "lvt_vs_prop_shift_pct": 11.736705159803318,
+        "lvt_par_log_eur": 2073.5850376199137
+      },
+      {
+        "dep": "93",
+        "n_parcelles": 157379,
+        "n_logements": 724403,
+        "val_totale_md_eur": 178.91684295865417,
+        "val_foncier_md_eur": 79.33483000173516,
+        "land_share_pct": 44.34173367348574,
+        "p_sol_med_eur_m2": 681.9110825238112,
+        "lvt_vs_prop_shift_pct": -23.8522228491316,
+        "lvt_par_log_eur": 826.6638994835528
+      },
+      {
+        "dep": "94",
+        "n_parcelles": 139308,
+        "n_logements": 655912,
+        "val_totale_md_eur": 211.3871355020378,
+        "val_foncier_md_eur": 113.11042361553159,
+        "land_share_pct": 53.508659998111,
+        "p_sol_med_eur_m2": 993.3951148028029,
+        "lvt_vs_prop_shift_pct": -8.109918588633358,
+        "lvt_par_log_eur": 1301.6744175193762
+      },
+      {
+        "dep": "78",
+        "n_parcelles": 261197,
+        "n_logements": 645897,
+        "val_totale_md_eur": 228.57624731769764,
+        "val_foncier_md_eur": 105.17528729392646,
+        "land_share_pct": 46.013218139741156,
+        "p_sol_med_eur_m2": 453.46800477083076,
+        "lvt_vs_prop_shift_pct": -20.98179320863103,
+        "lvt_par_log_eur": 1229.1241637757414
+      },
+      {
+        "dep": "91",
+        "n_parcelles": 252232,
+        "n_logements": 569550,
+        "val_totale_md_eur": 161.22356443806072,
+        "val_foncier_md_eur": 57.089158148282095,
+        "land_share_pct": 35.40993424085643,
+        "p_sol_med_eur_m2": 375.5649843032827,
+        "lvt_vs_prop_shift_pct": -39.1907451938003,
+        "lvt_par_log_eur": 756.6013288399699
+      },
+      {
+        "dep": "95",
+        "n_parcelles": 214125,
+        "n_logements": 508009,
+        "val_totale_md_eur": 143.36651864710717,
+        "val_foncier_md_eur": 52.95294252018223,
+        "land_share_pct": 36.93536191007363,
+        "p_sol_med_eur_m2": 468.08811893629496,
+        "lvt_vs_prop_shift_pct": -36.57113796169117,
+        "lvt_par_log_eur": 786.7993798116335
+      },
+      {
+        "dep": "77",
+        "n_parcelles": 347868,
+        "n_logements": 646306,
+        "val_totale_md_eur": 186.595940142727,
+        "val_foncier_md_eur": 55.54937870936428,
+        "land_share_pct": 29.76987530750917,
+        "p_sol_med_eur_m2": 257.9670371895312,
+        "lvt_vs_prop_shift_pct": -48.87638251995426,
+        "lvt_par_log_eur": 648.7633912496178
+      }
+    ],
+    "by_ring_type": [
+      {
+        "group": "paris_maison",
+        "n_parcelles": 4766,
+        "n_logements": 4766,
+        "val_foncier_md_eur": 3.86775467455205,
+        "land_share_pct": 65.09009476978989,
+        "lvt_vs_prop_shift_pct": 11.778805667731419,
+        "tax_prop_par_log_eur": 5480.128395269462,
+        "tax_lvt_par_log_eur": 6125.622069290421
+      },
+      {
+        "group": "paris_collectif",
+        "n_parcelles": 56803,
+        "n_logements": 1373980,
+        "val_foncier_md_eur": 631.8994148265998,
+        "land_share_pct": 77.82030358880435,
+        "lvt_vs_prop_shift_pct": 33.64031228748667,
+        "tax_prop_par_log_eur": 2597.6185523166023,
+        "tax_lvt_par_log_eur": 3471.465545353597
+      },
+      {
+        "group": "petite_couronne_maison",
+        "n_parcelles": 302735,
+        "n_logements": 302735,
+        "val_foncier_md_eur": 108.85028843698396,
+        "land_share_pct": 61.36175690845141,
+        "lvt_vs_prop_shift_pct": 5.376154776836994,
+        "tax_prop_par_log_eur": 2575.5496154114635,
+        "tax_lvt_par_log_eur": 2714.015149090213
+      },
+      {
+        "group": "petite_couronne_collectif",
+        "n_parcelles": 97041,
+        "n_logements": 1899658,
+        "val_foncier_md_eur": 309.4290860874151,
+        "land_share_pct": 55.255211739278664,
+        "lvt_vs_prop_shift_pct": -5.110576394477739,
+        "tax_prop_par_log_eur": 1295.7261456617694,
+        "tax_lvt_par_log_eur": 1229.5070711245025
+      },
+      {
+        "group": "grande_couronne_maison",
+        "n_parcelles": 971376,
+        "n_logements": 971376,
+        "val_foncier_md_eur": 182.72230184577714,
+        "land_share_pct": 44.034799619543286,
+        "lvt_vs_prop_shift_pct": -24.379318747359825,
+        "tax_prop_par_log_eur": 1877.6252637365249,
+        "tax_lvt_par_log_eur": 1419.8730158092417
+      },
+      {
+        "group": "grande_couronne_collectif",
+        "n_parcelles": 104046,
+        "n_logements": 1398386,
+        "val_foncier_md_eur": 88.04446482597793,
+        "land_share_pct": 28.884795094969355,
+        "lvt_vs_prop_shift_pct": -50.396325138377975,
+        "tax_prop_par_log_eur": 958.0903270854516,
+        "tax_lvt_par_log_eur": 475.2480107281183
+      }
+    ],
+    "by_income_decile": [
+      {
+        "decile": 1,
+        "rev_med_eur": 19358.39514824798,
+        "n_logements": 1302590,
+        "land_share_pct": 38.64565698651002,
+        "lvt_vs_prop_shift_pct": -33.634059107226356,
+        "tax_prop_par_log_eur": 857.7643728724324,
+        "tax_lvt_par_log_eur": 569.263396699789,
+        "share_maisons_pct": 72.91166109949928
+      },
+      {
+        "decile": 2,
+        "rev_med_eur": 22503.67714285714,
+        "n_logements": 621237,
+        "land_share_pct": 43.71345169927312,
+        "lvt_vs_prop_shift_pct": -24.931167486536644,
+        "tax_prop_par_log_eur": 1192.3344173771145,
+        "tax_lvt_par_log_eur": 895.0715267812051,
+        "share_maisons_pct": 81.27905008658065
+      },
+      {
+        "decile": 3,
+        "rev_med_eur": 24453.677199281865,
+        "n_logements": 463604,
+        "land_share_pct": 44.42075063075783,
+        "lvt_vs_prop_shift_pct": -23.716527531086495,
+        "tax_prop_par_log_eur": 1306.6774556842026,
+        "tax_lvt_par_log_eur": 996.7789371643578,
+        "share_maisons_pct": 85.48750472072823
+      },
+      {
+        "decile": 4,
+        "rev_med_eur": 26053.315062761507,
+        "n_logements": 407080,
+        "land_share_pct": 46.67832326421249,
+        "lvt_vs_prop_shift_pct": -19.839612409542706,
+        "tax_prop_par_log_eur": 1418.072750648273,
+        "tax_lvt_par_log_eur": 1136.7326132343148,
+        "share_maisons_pct": 87.52920503725879
+      },
+      {
+        "decile": 5,
+        "rev_med_eur": 27526.807407407407,
+        "n_logements": 377056,
+        "land_share_pct": 47.33985518493282,
+        "lvt_vs_prop_shift_pct": -18.703567850524504,
+        "tax_prop_par_log_eur": 1467.6808689124912,
+        "tax_lvt_par_log_eur": 1193.1721817662756,
+        "share_maisons_pct": 88.987982866145
+      },
+      {
+        "decile": 6,
+        "rev_med_eur": 28982.32355212355,
+        "n_logements": 367229,
+        "land_share_pct": 51.049070803177145,
+        "lvt_vs_prop_shift_pct": -12.333755466046625,
+        "tax_prop_par_log_eur": 1595.0976412376426,
+        "tax_lvt_par_log_eur": 1398.3621987227139,
+        "share_maisons_pct": 89.5555135976249
+      },
+      {
+        "decile": 7,
+        "rev_med_eur": 30576.526724137933,
+        "n_logements": 401465,
+        "land_share_pct": 54.3931727059341,
+        "lvt_vs_prop_shift_pct": -6.590950542449381,
+        "tax_prop_par_log_eur": 1695.8559478118948,
+        "tax_lvt_par_log_eur": 1584.0829210204267,
+        "share_maisons_pct": 88.85308439444835
+      },
+      {
+        "decile": 8,
+        "rev_med_eur": 32689.523076923077,
+        "n_logements": 492793,
+        "land_share_pct": 59.41570442039668,
+        "lvt_vs_prop_shift_pct": 2.0342112192062167,
+        "tax_prop_par_log_eur": 1831.8719048697897,
+        "tax_lvt_par_log_eur": 1869.1360486801373,
+        "share_maisons_pct": 86.42973377595521
+      },
+      {
+        "decile": 9,
+        "rev_med_eur": 35718.59084919473,
+        "n_logements": 660094,
+        "land_share_pct": 65.979665852817,
+        "lvt_vs_prop_shift_pct": 13.306460429473631,
+        "tax_prop_par_log_eur": 2114.390729706354,
+        "tax_lvt_par_log_eur": 2395.7412954791885,
+        "share_maisons_pct": 80.14793978225765
+      },
+      {
+        "decile": 10,
+        "rev_med_eur": 42136.271309192205,
+        "n_logements": 856134,
+        "land_share_pct": 75.42307718514941,
+        "lvt_vs_prop_shift_pct": 29.52357063480642,
+        "tax_prop_par_log_eur": 3312.9337078165463,
+        "tax_lvt_par_log_eur": 4291.030031128074,
+        "share_maisons_pct": 70.9958541331754
+      }
+    ]
+  }
+}

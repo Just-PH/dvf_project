@@ -1,0 +1,951 @@
+{
+  "scope": "Core Metropolis IDF (75, 92, 93, 94)",
+  "n_unique_parcels_enriched": 185504,
+  "apartments_by_dep": {
+    "75": {
+      "dep": "75",
+      "n_sales": 361598,
+      "n_parcels": 41081,
+      "median_land_share_pct": 78.3,
+      "dirac_sigma_tx": {
+        "n_pairs": 24551.0,
+        "sigma_tx": 0.13716985982195662,
+        "sigma_tx_mad_pct": 13.72,
+        "sigma_tx_trim_pct": 15.55
+      },
+      "within_250m_reg": {
+        "n_obs": 361515,
+        "n_cells_250m": 1150,
+        "n_parcels": 41054,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0023,
+            "se": 0.0012,
+            "t": -1.92,
+            "pct_effect": -0.23
+          },
+          "open_space_50m_per_10pp": {
+            "coef": 0.0053,
+            "se": 0.0006,
+            "t": 8.47,
+            "pct_effect": 0.53
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": 0.0025,
+            "se": 0.0028,
+            "t": 0.9,
+            "pct_effect": 0.25
+          },
+          "near_river_150m": {
+            "coef": -0.0004,
+            "se": 0.0072,
+            "t": -0.05,
+            "pct_effect": -0.04
+          },
+          "near_highway_150m": {
+            "coef": -0.041,
+            "se": 0.0079,
+            "t": -5.23,
+            "pct_effect": -4.02
+          },
+          "log_area": {
+            "coef": 0.0838,
+            "se": 0.0016,
+            "t": 51.75,
+            "pct_effect": 8.74
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 361598.0,
+          "median_ratio": 0.9611,
+          "mdape_pct": 13.19,
+          "cod_pct": 19.98,
+          "prd": 1.1106,
+          "prb": -0.0769,
+          "sigma_obs_mad_pct": 19.1,
+          "sigma_obs_trim_pct": 22.34,
+          "sigma_tx_pct": 13.72,
+          "sigma_fund_mad_pct": 13.29,
+          "cod_denoised_pct": 15.77,
+          "cod_fund_normal_pct": 10.6
+        },
+        "P7_aniso_graph_cal": {
+          "n": 361598.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 11.49,
+          "cod_pct": 18.6,
+          "prd": 1.0677,
+          "prb": -0.0391,
+          "sigma_obs_mad_pct": 17.19,
+          "sigma_obs_trim_pct": 20.74,
+          "sigma_tx_pct": 13.72,
+          "sigma_fund_mad_pct": 10.35,
+          "cod_denoised_pct": 13.95,
+          "cod_fund_normal_pct": 8.26
+        }
+      },
+      "parcel_cv_implied_land_eur": {
+        "P3_smooth_rbf": {
+          "n": 361598.0,
+          "median_ratio": 0.9501,
+          "mdape_pct": 16.89,
+          "cod_pct": 31.7,
+          "prd": 1.2138,
+          "prb": -0.115,
+          "sigma_obs_mad_pct": 24.5,
+          "sigma_obs_trim_pct": 30.6,
+          "sigma_tx_pct": 17.52,
+          "sigma_fund_mad_pct": 17.13,
+          "cod_denoised_pct": 25.99,
+          "cod_fund_normal_pct": 13.66
+        },
+        "P7_aniso_graph_cal": {
+          "n": 361598.0,
+          "median_ratio": 1.0001,
+          "mdape_pct": 14.67,
+          "cod_pct": 29.67,
+          "prd": 1.1542,
+          "prb": -0.0722,
+          "sigma_obs_mad_pct": 22.03,
+          "sigma_obs_trim_pct": 28.65,
+          "sigma_tx_pct": 17.52,
+          "sigma_fund_mad_pct": 13.37,
+          "cod_denoised_pct": 23.48,
+          "cod_fund_normal_pct": 10.67
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 67232.0,
+          "median_ratio": 0.9646,
+          "mdape_pct": 13.77,
+          "cod_pct": 19.96,
+          "prd": 1.1424,
+          "prb": -0.0985,
+          "sigma_obs_mad_pct": 20.13,
+          "sigma_obs_trim_pct": 22.88,
+          "sigma_tx_pct": 13.72,
+          "sigma_fund_mad_pct": 14.73,
+          "cod_denoised_pct": 15.98,
+          "cod_fund_normal_pct": 11.75
+        },
+        "P7_aniso_graph": {
+          "n": 67232.0,
+          "median_ratio": 0.9755,
+          "mdape_pct": 11.9,
+          "cod_pct": 17.88,
+          "prd": 1.0954,
+          "prb": -0.0594,
+          "sigma_obs_mad_pct": 17.48,
+          "sigma_obs_trim_pct": 20.33,
+          "sigma_tx_pct": 13.72,
+          "sigma_fund_mad_pct": 10.84,
+          "cod_denoised_pct": 13.2,
+          "cod_fund_normal_pct": 8.65
+        }
+      }
+    },
+    "92": {
+      "dep": "92",
+      "n_sales": 202020,
+      "n_parcels": 18587,
+      "median_land_share_pct": 66.8,
+      "dirac_sigma_tx": {
+        "n_pairs": 13698.0,
+        "sigma_tx": 0.1121301593370844,
+        "sigma_tx_mad_pct": 11.21,
+        "sigma_tx_trim_pct": 12.52
+      },
+      "within_250m_reg": {
+        "n_obs": 201376,
+        "n_cells_250m": 1674,
+        "n_parcels": 18321,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0178,
+            "se": 0.0027,
+            "t": -6.68,
+            "pct_effect": -1.77
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.0025,
+            "se": 0.0011,
+            "t": -2.31,
+            "pct_effect": -0.25
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": -0.0092,
+            "se": 0.0053,
+            "t": -1.73,
+            "pct_effect": -0.91
+          },
+          "near_river_150m": {
+            "coef": 0.0196,
+            "se": 0.0199,
+            "t": 0.99,
+            "pct_effect": 1.98
+          },
+          "near_highway_150m": {
+            "coef": -0.0223,
+            "se": 0.0077,
+            "t": -2.89,
+            "pct_effect": -2.2
+          },
+          "log_area": {
+            "coef": 0.075,
+            "se": 0.0037,
+            "t": 20.52,
+            "pct_effect": 7.79
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 202020.0,
+          "median_ratio": 0.9652,
+          "mdape_pct": 13.26,
+          "cod_pct": 17.82,
+          "prd": 1.0773,
+          "prb": -0.0854,
+          "sigma_obs_mad_pct": 19.3,
+          "sigma_obs_trim_pct": 20.13,
+          "sigma_tx_pct": 11.21,
+          "sigma_fund_mad_pct": 15.7,
+          "cod_denoised_pct": 14.8,
+          "cod_fund_normal_pct": 12.53
+        },
+        "P7_aniso_graph_cal": {
+          "n": 202020.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 10.54,
+          "cod_pct": 15.29,
+          "prd": 1.0408,
+          "prb": -0.0395,
+          "sigma_obs_mad_pct": 15.73,
+          "sigma_obs_trim_pct": 17.26,
+          "sigma_tx_pct": 11.21,
+          "sigma_fund_mad_pct": 11.04,
+          "cod_denoised_pct": 11.62,
+          "cod_fund_normal_pct": 8.81
+        }
+      },
+      "parcel_cv_implied_land_eur": {
+        "P3_smooth_rbf": {
+          "n": 202020.0,
+          "median_ratio": 0.9473,
+          "mdape_pct": 20.06,
+          "cod_pct": 32.89,
+          "prd": 1.1917,
+          "prb": -0.1413,
+          "sigma_obs_mad_pct": 29.46,
+          "sigma_obs_trim_pct": 33.02,
+          "sigma_tx_pct": 16.79,
+          "sigma_fund_mad_pct": 24.21,
+          "cod_denoised_pct": 28.32,
+          "cod_fund_normal_pct": 19.32
+        },
+        "P7_aniso_graph_cal": {
+          "n": 202020.0,
+          "median_ratio": 0.9999,
+          "mdape_pct": 15.84,
+          "cod_pct": 28.52,
+          "prd": 1.1291,
+          "prb": -0.0938,
+          "sigma_obs_mad_pct": 23.82,
+          "sigma_obs_trim_pct": 28.87,
+          "sigma_tx_pct": 16.79,
+          "sigma_fund_mad_pct": 16.9,
+          "cod_denoised_pct": 23.2,
+          "cod_fund_normal_pct": 13.49
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 35687.0,
+          "median_ratio": 0.9601,
+          "mdape_pct": 13.69,
+          "cod_pct": 17.77,
+          "prd": 1.0825,
+          "prb": -0.0951,
+          "sigma_obs_mad_pct": 19.79,
+          "sigma_obs_trim_pct": 20.2,
+          "sigma_tx_pct": 11.21,
+          "sigma_fund_mad_pct": 16.31,
+          "cod_denoised_pct": 14.78,
+          "cod_fund_normal_pct": 13.01
+        },
+        "P7_aniso_graph": {
+          "n": 35687.0,
+          "median_ratio": 0.9775,
+          "mdape_pct": 10.19,
+          "cod_pct": 13.93,
+          "prd": 1.0428,
+          "prb": -0.0416,
+          "sigma_obs_mad_pct": 14.8,
+          "sigma_obs_trim_pct": 15.92,
+          "sigma_tx_pct": 11.21,
+          "sigma_fund_mad_pct": 9.65,
+          "cod_denoised_pct": 9.89,
+          "cod_fund_normal_pct": 7.7
+        }
+      }
+    },
+    "93": {
+      "dep": "93",
+      "n_sales": 88717,
+      "n_parcels": 10717,
+      "median_land_share_pct": 43.8,
+      "dirac_sigma_tx": {
+        "n_pairs": 7634.0,
+        "sigma_tx": 0.11546480684820228,
+        "sigma_tx_mad_pct": 11.55,
+        "sigma_tx_trim_pct": 12.71
+      },
+      "within_250m_reg": {
+        "n_obs": 86674,
+        "n_cells_250m": 1333,
+        "n_parcels": 9731,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0194,
+            "se": 0.0048,
+            "t": -4.04,
+            "pct_effect": -1.92
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.0033,
+            "se": 0.0016,
+            "t": -2.02,
+            "pct_effect": -0.33
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": -0.0126,
+            "se": 0.0076,
+            "t": -1.67,
+            "pct_effect": -1.25
+          },
+          "near_river_150m": {
+            "coef": -0.0281,
+            "se": 0.023,
+            "t": -1.22,
+            "pct_effect": -2.77
+          },
+          "near_highway_150m": {
+            "coef": -0.0551,
+            "se": 0.0139,
+            "t": -3.97,
+            "pct_effect": -5.36
+          },
+          "log_area": {
+            "coef": -0.081,
+            "se": 0.0069,
+            "t": -11.72,
+            "pct_effect": -7.78
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 88717.0,
+          "median_ratio": 0.9518,
+          "mdape_pct": 13.15,
+          "cod_pct": 16.88,
+          "prd": 1.0277,
+          "prb": 0.0027,
+          "sigma_obs_mad_pct": 18.81,
+          "sigma_obs_trim_pct": 19.41,
+          "sigma_tx_pct": 11.55,
+          "sigma_fund_mad_pct": 14.85,
+          "cod_denoised_pct": 13.56,
+          "cod_fund_normal_pct": 11.85
+        },
+        "P7_aniso_graph_cal": {
+          "n": 88717.0,
+          "median_ratio": 0.9999,
+          "mdape_pct": 10.12,
+          "cod_pct": 13.06,
+          "prd": 1.0306,
+          "prb": -0.04,
+          "sigma_obs_mad_pct": 15.02,
+          "sigma_obs_trim_pct": 15.16,
+          "sigma_tx_pct": 11.55,
+          "sigma_fund_mad_pct": 9.6,
+          "cod_denoised_pct": 8.46,
+          "cod_fund_normal_pct": 7.66
+        }
+      },
+      "parcel_cv_implied_land_eur": {
+        "P3_smooth_rbf": {
+          "n": 88717.0,
+          "median_ratio": 0.8852,
+          "mdape_pct": 30.54,
+          "cod_pct": 44.29,
+          "prd": 1.1228,
+          "prb": 0.0377,
+          "sigma_obs_mad_pct": 46.05,
+          "sigma_obs_trim_pct": 46.66,
+          "sigma_tx_pct": 26.39,
+          "sigma_fund_mad_pct": 37.74,
+          "cod_denoised_pct": 36.53,
+          "cod_fund_normal_pct": 30.11
+        },
+        "P7_aniso_graph_cal": {
+          "n": 88717.0,
+          "median_ratio": 0.9998,
+          "mdape_pct": 22.68,
+          "cod_pct": 33.76,
+          "prd": 1.1589,
+          "prb": -0.1181,
+          "sigma_obs_mad_pct": 34.6,
+          "sigma_obs_trim_pct": 35.22,
+          "sigma_tx_pct": 26.39,
+          "sigma_fund_mad_pct": 22.39,
+          "cod_denoised_pct": 22.36,
+          "cod_fund_normal_pct": 17.86
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 14407.0,
+          "median_ratio": 0.947,
+          "mdape_pct": 12.57,
+          "cod_pct": 15.78,
+          "prd": 1.0349,
+          "prb": -0.0288,
+          "sigma_obs_mad_pct": 17.84,
+          "sigma_obs_trim_pct": 18.38,
+          "sigma_tx_pct": 11.55,
+          "sigma_fund_mad_pct": 13.6,
+          "cod_denoised_pct": 12.27,
+          "cod_fund_normal_pct": 10.85
+        },
+        "P7_aniso_graph": {
+          "n": 14407.0,
+          "median_ratio": 0.9837,
+          "mdape_pct": 8.88,
+          "cod_pct": 11.88,
+          "prd": 1.0315,
+          "prb": -0.0518,
+          "sigma_obs_mad_pct": 13.27,
+          "sigma_obs_trim_pct": 13.98,
+          "sigma_tx_pct": 11.55,
+          "sigma_fund_mad_pct": 6.54,
+          "cod_denoised_pct": 6.7,
+          "cod_fund_normal_pct": 5.22
+        }
+      }
+    },
+    "94": {
+      "dep": "94",
+      "n_sales": 129118,
+      "n_parcels": 13058,
+      "median_land_share_pct": 54.1,
+      "dirac_sigma_tx": {
+        "n_pairs": 9230.0,
+        "sigma_tx": 0.10875042968972383,
+        "sigma_tx_mad_pct": 10.88,
+        "sigma_tx_trim_pct": 12.12
+      },
+      "within_250m_reg": {
+        "n_obs": 127756,
+        "n_cells_250m": 1586,
+        "n_parcels": 12421,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0169,
+            "se": 0.0046,
+            "t": -3.7,
+            "pct_effect": -1.68
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.0032,
+            "se": 0.0016,
+            "t": -1.92,
+            "pct_effect": -0.31
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": 0.0122,
+            "se": 0.0096,
+            "t": 1.27,
+            "pct_effect": 1.22
+          },
+          "near_river_150m": {
+            "coef": 0.0214,
+            "se": 0.0164,
+            "t": 1.3,
+            "pct_effect": 2.16
+          },
+          "near_highway_150m": {
+            "coef": -0.0232,
+            "se": 0.0099,
+            "t": -2.33,
+            "pct_effect": -2.29
+          },
+          "log_area": {
+            "coef": -0.0397,
+            "se": 0.0055,
+            "t": -7.19,
+            "pct_effect": -3.89
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 129118.0,
+          "median_ratio": 0.9644,
+          "mdape_pct": 13.44,
+          "cod_pct": 17.04,
+          "prd": 1.0559,
+          "prb": -0.0631,
+          "sigma_obs_mad_pct": 19.67,
+          "sigma_obs_trim_pct": 19.43,
+          "sigma_tx_pct": 10.88,
+          "sigma_fund_mad_pct": 16.4,
+          "cod_denoised_pct": 14.12,
+          "cod_fund_normal_pct": 13.08
+        },
+        "P7_aniso_graph_cal": {
+          "n": 129118.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 10.09,
+          "cod_pct": 13.65,
+          "prd": 1.033,
+          "prb": -0.041,
+          "sigma_obs_mad_pct": 15.03,
+          "sigma_obs_trim_pct": 15.59,
+          "sigma_tx_pct": 10.88,
+          "sigma_fund_mad_pct": 10.37,
+          "cod_denoised_pct": 9.78,
+          "cod_fund_normal_pct": 8.28
+        }
+      },
+      "parcel_cv_implied_land_eur": {
+        "P3_smooth_rbf": {
+          "n": 129118.0,
+          "median_ratio": 0.9319,
+          "mdape_pct": 25.21,
+          "cod_pct": 38.12,
+          "prd": 1.1939,
+          "prb": -0.1101,
+          "sigma_obs_mad_pct": 37.36,
+          "sigma_obs_trim_pct": 38.65,
+          "sigma_tx_pct": 20.11,
+          "sigma_fund_mad_pct": 31.48,
+          "cod_denoised_pct": 32.55,
+          "cod_fund_normal_pct": 25.12
+        },
+        "P7_aniso_graph_cal": {
+          "n": 129118.0,
+          "median_ratio": 1.0001,
+          "mdape_pct": 18.83,
+          "cod_pct": 30.8,
+          "prd": 1.1381,
+          "prb": -0.1064,
+          "sigma_obs_mad_pct": 28.55,
+          "sigma_obs_trim_pct": 32.0,
+          "sigma_tx_pct": 20.11,
+          "sigma_fund_mad_pct": 20.26,
+          "cod_denoised_pct": 23.95,
+          "cod_fund_normal_pct": 16.16
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P3_smooth_rbf": {
+          "n": 21313.0,
+          "median_ratio": 0.9696,
+          "mdape_pct": 13.39,
+          "cod_pct": 16.65,
+          "prd": 1.0632,
+          "prb": -0.0823,
+          "sigma_obs_mad_pct": 19.9,
+          "sigma_obs_trim_pct": 19.28,
+          "sigma_tx_pct": 10.88,
+          "sigma_fund_mad_pct": 16.66,
+          "cod_denoised_pct": 13.75,
+          "cod_fund_normal_pct": 13.3
+        },
+        "P7_aniso_graph": {
+          "n": 21313.0,
+          "median_ratio": 0.9899,
+          "mdape_pct": 9.21,
+          "cod_pct": 12.18,
+          "prd": 1.0364,
+          "prb": -0.0504,
+          "sigma_obs_mad_pct": 13.7,
+          "sigma_obs_trim_pct": 14.1,
+          "sigma_tx_pct": 10.88,
+          "sigma_fund_mad_pct": 8.33,
+          "cod_denoised_pct": 7.75,
+          "cod_fund_normal_pct": 6.64
+        }
+      }
+    }
+  },
+  "houses_by_dep": {
+    "92": {
+      "dep": "92",
+      "n_sales": 25691,
+      "n_parcels": 22950,
+      "median_land_share_pct": 76.5,
+      "dirac_sigma_tx": {
+        "n_pairs": 589.0,
+        "sigma_tx": 0.13300520230722537,
+        "sigma_tx_mad_pct": 13.3,
+        "sigma_tx_trim_pct": 24.55
+      },
+      "within_250m_reg": {
+        "n_obs": 23454,
+        "n_cells_250m": 1048,
+        "n_parcels": 20888,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0105,
+            "se": 0.0071,
+            "t": -1.48,
+            "pct_effect": -1.04
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.01,
+            "se": 0.0023,
+            "t": -4.38,
+            "pct_effect": -0.99
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": 0.0031,
+            "se": 0.0158,
+            "t": 0.2,
+            "pct_effect": 0.31
+          },
+          "near_river_150m": {
+            "coef": 0.0322,
+            "se": 0.0271,
+            "t": 1.19,
+            "pct_effect": 3.28
+          },
+          "near_highway_150m": {
+            "coef": -0.0077,
+            "se": 0.011,
+            "t": -0.69,
+            "pct_effect": -0.76
+          },
+          "log_area": {
+            "coef": 0.3474,
+            "se": 0.0077,
+            "t": 44.95,
+            "pct_effect": 41.54
+          },
+          "log_lot_area": {
+            "coef": -0.7211,
+            "se": 0.0061,
+            "t": -118.91,
+            "pct_effect": -51.38
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P2_M3_smooth": {
+          "n": 25691.0,
+          "median_ratio": 0.884,
+          "mdape_pct": 21.81,
+          "cod_pct": 29.54,
+          "prd": 1.1786,
+          "prb": -0.342,
+          "sigma_obs_mad_pct": 30.01,
+          "sigma_obs_trim_pct": 31.51,
+          "sigma_tx_pct": 13.3,
+          "sigma_fund_mad_pct": 26.9,
+          "cod_denoised_pct": 26.78,
+          "cod_fund_normal_pct": 21.46
+        },
+        "P7_aniso_graph_cal": {
+          "n": 25691.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 14.6,
+          "cod_pct": 21.8,
+          "prd": 1.0852,
+          "prb": -0.0999,
+          "sigma_obs_mad_pct": 21.82,
+          "sigma_obs_trim_pct": 23.67,
+          "sigma_tx_pct": 13.3,
+          "sigma_fund_mad_pct": 17.3,
+          "cod_denoised_pct": 18.04,
+          "cod_fund_normal_pct": 13.8
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P2_M3_smooth": {
+          "n": 4269.0,
+          "median_ratio": 0.8855,
+          "mdape_pct": 21.77,
+          "cod_pct": 28.91,
+          "prd": 1.1769,
+          "prb": -0.3374,
+          "sigma_obs_mad_pct": 30.27,
+          "sigma_obs_trim_pct": 31.57,
+          "sigma_tx_pct": 13.3,
+          "sigma_fund_mad_pct": 27.19,
+          "cod_denoised_pct": 26.22,
+          "cod_fund_normal_pct": 21.69
+        },
+        "P7_aniso_graph": {
+          "n": 4269.0,
+          "median_ratio": 1.0132,
+          "mdape_pct": 15.17,
+          "cod_pct": 21.57,
+          "prd": 1.0758,
+          "prb": -0.0769,
+          "sigma_obs_mad_pct": 22.73,
+          "sigma_obs_trim_pct": 23.82,
+          "sigma_tx_pct": 13.3,
+          "sigma_fund_mad_pct": 18.44,
+          "cod_denoised_pct": 17.9,
+          "cod_fund_normal_pct": 14.71
+        }
+      }
+    },
+    "93": {
+      "dep": "93",
+      "n_sales": 44681,
+      "n_parcels": 40389,
+      "median_land_share_pct": 66.2,
+      "dirac_sigma_tx": {
+        "n_pairs": 989.0,
+        "sigma_tx": 0.12318312353538477,
+        "sigma_tx_mad_pct": 12.32,
+        "sigma_tx_trim_pct": 19.97
+      },
+      "within_250m_reg": {
+        "n_obs": 42172,
+        "n_cells_250m": 1636,
+        "n_parcels": 38050,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0128,
+            "se": 0.006,
+            "t": -2.12,
+            "pct_effect": -1.27
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.007,
+            "se": 0.0021,
+            "t": -3.25,
+            "pct_effect": -0.69
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": -0.0206,
+            "se": 0.0166,
+            "t": -1.24,
+            "pct_effect": -2.04
+          },
+          "near_river_150m": {
+            "coef": 0.0083,
+            "se": 0.0139,
+            "t": 0.6,
+            "pct_effect": 0.84
+          },
+          "near_highway_150m": {
+            "coef": -0.0103,
+            "se": 0.0098,
+            "t": -1.05,
+            "pct_effect": -1.03
+          },
+          "log_area": {
+            "coef": -0.0433,
+            "se": 0.0065,
+            "t": -6.64,
+            "pct_effect": -4.24
+          },
+          "log_lot_area": {
+            "coef": -0.6807,
+            "se": 0.0053,
+            "t": -127.64,
+            "pct_effect": -49.37
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P2_M3_smooth": {
+          "n": 44681.0,
+          "median_ratio": 1.0646,
+          "mdape_pct": 15.18,
+          "cod_pct": 19.74,
+          "prd": 1.0831,
+          "prb": -0.1981,
+          "sigma_obs_mad_pct": 20.9,
+          "sigma_obs_trim_pct": 22.7,
+          "sigma_tx_pct": 12.32,
+          "sigma_fund_mad_pct": 16.88,
+          "cod_denoised_pct": 16.58,
+          "cod_fund_normal_pct": 13.47
+        },
+        "P7_aniso_graph_cal": {
+          "n": 44681.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 11.97,
+          "cod_pct": 17.14,
+          "prd": 1.0582,
+          "prb": -0.1178,
+          "sigma_obs_mad_pct": 17.89,
+          "sigma_obs_trim_pct": 19.52,
+          "sigma_tx_pct": 12.32,
+          "sigma_fund_mad_pct": 12.97,
+          "cod_denoised_pct": 13.3,
+          "cod_fund_normal_pct": 10.35
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P2_M3_smooth": {
+          "n": 7211.0,
+          "median_ratio": 1.0699,
+          "mdape_pct": 15.8,
+          "cod_pct": 19.51,
+          "prd": 1.0813,
+          "prb": -0.1841,
+          "sigma_obs_mad_pct": 20.97,
+          "sigma_obs_trim_pct": 22.97,
+          "sigma_tx_pct": 12.32,
+          "sigma_fund_mad_pct": 16.97,
+          "cod_denoised_pct": 16.47,
+          "cod_fund_normal_pct": 13.54
+        },
+        "P7_aniso_graph": {
+          "n": 7211.0,
+          "median_ratio": 1.0059,
+          "mdape_pct": 12.33,
+          "cod_pct": 17.27,
+          "prd": 1.0516,
+          "prb": -0.0719,
+          "sigma_obs_mad_pct": 18.24,
+          "sigma_obs_trim_pct": 19.92,
+          "sigma_tx_pct": 12.32,
+          "sigma_fund_mad_pct": 13.45,
+          "cod_denoised_pct": 13.57,
+          "cod_fund_normal_pct": 10.73
+        }
+      }
+    },
+    "94": {
+      "dep": "94",
+      "n_sales": 39163,
+      "n_parcels": 34775,
+      "median_land_share_pct": 68.9,
+      "dirac_sigma_tx": {
+        "n_pairs": 1024.0,
+        "sigma_tx": 0.12702291101365515,
+        "sigma_tx_mad_pct": 12.7,
+        "sigma_tx_trim_pct": 21.02
+      },
+      "within_250m_reg": {
+        "n_obs": 36604,
+        "n_cells_250m": 1642,
+        "n_parcels": 32413,
+        "params": {
+          "noise_lden_per_10db": {
+            "coef": -0.0109,
+            "se": 0.0057,
+            "t": -1.9,
+            "pct_effect": -1.09
+          },
+          "open_space_50m_per_10pp": {
+            "coef": -0.0024,
+            "se": 0.0022,
+            "t": -1.12,
+            "pct_effect": -0.24
+          },
+          "nbr_height_mean_per_10m": {
+            "coef": -0.0079,
+            "se": 0.0174,
+            "t": -0.45,
+            "pct_effect": -0.78
+          },
+          "near_river_150m": {
+            "coef": 0.0097,
+            "se": 0.013,
+            "t": 0.75,
+            "pct_effect": 0.97
+          },
+          "near_highway_150m": {
+            "coef": -0.0021,
+            "se": 0.0113,
+            "t": -0.18,
+            "pct_effect": -0.21
+          },
+          "log_area": {
+            "coef": 0.13,
+            "se": 0.0069,
+            "t": 18.91,
+            "pct_effect": 13.88
+          },
+          "log_lot_area": {
+            "coef": -0.7257,
+            "se": 0.0053,
+            "t": -136.56,
+            "pct_effect": -51.6
+          }
+        }
+      },
+      "parcel_cv_total_eur": {
+        "P2_M3_smooth": {
+          "n": 39163.0,
+          "median_ratio": 0.983,
+          "mdape_pct": 17.65,
+          "cod_pct": 24.41,
+          "prd": 1.1376,
+          "prb": -0.3022,
+          "sigma_obs_mad_pct": 26.46,
+          "sigma_obs_trim_pct": 27.99,
+          "sigma_tx_pct": 12.7,
+          "sigma_fund_mad_pct": 23.22,
+          "cod_denoised_pct": 21.75,
+          "cod_fund_normal_pct": 18.52
+        },
+        "P7_aniso_graph_cal": {
+          "n": 39163.0,
+          "median_ratio": 1.0,
+          "mdape_pct": 12.51,
+          "cod_pct": 18.24,
+          "prd": 1.0649,
+          "prb": -0.0852,
+          "sigma_obs_mad_pct": 18.63,
+          "sigma_obs_trim_pct": 20.47,
+          "sigma_tx_pct": 12.7,
+          "sigma_fund_mad_pct": 13.63,
+          "cod_denoised_pct": 14.3,
+          "cod_fund_normal_pct": 10.88
+        }
+      },
+      "temporal_2024_2026_total_eur": {
+        "P2_M3_smooth": {
+          "n": 6336.0,
+          "median_ratio": 0.9934,
+          "mdape_pct": 18.23,
+          "cod_pct": 23.33,
+          "prd": 1.1295,
+          "prb": -0.2901,
+          "sigma_obs_mad_pct": 27.09,
+          "sigma_obs_trim_pct": 27.77,
+          "sigma_tx_pct": 12.7,
+          "sigma_fund_mad_pct": 23.93,
+          "cod_denoised_pct": 20.74,
+          "cod_fund_normal_pct": 19.09
+        },
+        "P7_aniso_graph": {
+          "n": 6336.0,
+          "median_ratio": 1.0105,
+          "mdape_pct": 12.63,
+          "cod_pct": 17.21,
+          "prd": 1.0517,
+          "prb": -0.0575,
+          "sigma_obs_mad_pct": 18.99,
+          "sigma_obs_trim_pct": 19.72,
+          "sigma_tx_pct": 12.7,
+          "sigma_fund_mad_pct": 14.12,
+          "cod_denoised_pct": 13.17,
+          "cod_fund_normal_pct": 11.27
+        }
+      }
+    }
+  }
+}

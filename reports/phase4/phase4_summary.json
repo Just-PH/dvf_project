@@ -1,0 +1,174 @@
+{
+  "land_share_predictability": {
+    "loc_only": {
+      "r2": 0.4761470368398323,
+      "mae_pp": 10.929565110308642
+    },
+    "loc_plus_type": {
+      "r2": 0.6552645958359711,
+      "mae_pp": 8.895595603435744
+    },
+    "loc_type_density": {
+      "r2": 0.9546515461740922,
+      "mae_pp": 3.1670665644997125
+    },
+    "loc_only_maison": {
+      "r2": 0.5112881707626965,
+      "mae_pp": 10.039105274546593
+    },
+    "loc_only_collectif": {
+      "r2": 0.9657249782730407,
+      "mae_pp": 3.5786032736186626
+    }
+  },
+  "repeat_sales": {
+    "n_repeat_pairs_clean": 38742,
+    "n_unique_parcels": 36111,
+    "median_gap_years": 4.561259411362081,
+    "sigma_tx_idiosyncratic_log": 0.1868537528596129,
+    "sigma_tx_short_horizon_log": 0.22723510922742557,
+    "implied_min_cod_house_pct": 11.320133766556447,
+    "implied_min_cod_land_pct": 22.640267533112894,
+    "corr_yoy_rs_vs_hedonic_house": 0.9546402921413972,
+    "corr_yoy_rs_implied_land_vs_m3": 0.6136679071645158,
+    "rs_house_mir_semi_elast": -0.031729502948097024,
+    "rs_house_mir_se_hac": 0.010675228940931975,
+    "rs_implied_land_mir_semi_elast": -0.07362339425009978,
+    "rs_implied_land_mir_se_hac": 0.015097374204070977
+  },
+  "cost_sensitivity": [
+    {
+      "scenario": "Bas (c_mais≈1450 / c_coll=2000)",
+      "val_totale_md_eur": 2275.093470461329,
+      "val_foncier_md_eur": 1478.915898429752,
+      "land_share_pct": 65.00462146418393,
+      "paris_land_share_pct": 81.43626909379661,
+      "paris_shift_pct": 25.27766066396704,
+      "d1_shift_pct": -25.005603060992865,
+      "d10_shift_pct": 22.209322027034606,
+      "tau_lvt_static_pct": 0.6761709716297972,
+      "tau_lvt_postcap_emp_pct": 0.7010369613057198
+    },
+    {
+      "scenario": "Central (c_mais≈1710 / c_coll=2400)",
+      "val_totale_md_eur": 2275.093470461329,
+      "val_foncier_md_eur": 1324.8183881723799,
+      "land_share_pct": 58.23138281451538,
+      "paris_land_share_pct": 77.72782143374496,
+      "paris_shift_pct": 33.48098169217732,
+      "d1_shift_pct": -33.632830247505794,
+      "d10_shift_pct": 29.523074225104384,
+      "tau_lvt_static_pct": 0.7548204409960864,
+      "tau_lvt_postcap_emp_pct": 0.7860120527429006
+    },
+    {
+      "scenario": "Haut (c_mais≈2000 / c_coll=2800)",
+      "val_totale_md_eur": 2275.093470461329,
+      "val_foncier_md_eur": 1175.250498554574,
+      "land_share_pct": 51.657240188741085,
+      "paris_land_share_pct": 74.01528887120928,
+      "paris_shift_pct": 43.28153923976223,
+      "d1_shift_pct": -42.21651369051145,
+      "d10_shift_pct": 38.05884313560048,
+      "tau_lvt_static_pct": 0.8508824299414359,
+      "tau_lvt_postcap_emp_pct": 0.8908415680083467
+    }
+  ],
+  "rei_2025_comparison": {
+    "n_communes_matched": 1262,
+    "total_tfpb_reel_2025_md_eur": 9.312275868,
+    "total_res_wealth_md_eur": 2274.906072088049,
+    "total_bare_land_md_eur": 1324.752211673191,
+    "implied_regional_lvt_rate_for_full_tfpb_pct": 0.7029447307914581,
+    "by_dep": [
+      {
+        "dep": "75",
+        "n_communes": 1,
+        "taux_vote_tfpb_moy_pct": 20.5,
+        "tfpb_reel_2025_md_eur": 1.840896539,
+        "tfpb_eff_pct_vt": 0.22506490477270844,
+        "lvt_equiv_md_eur": 4.4690918181103445,
+        "tfpb_par_log_eur": 1335.1962863355543,
+        "lvt_par_log_eur": 3241.4177942205056,
+        "shift_lvt_vs_rei_pct": 142.76713674186254
+      },
+      {
+        "dep": "92",
+        "n_communes": 36,
+        "taux_vote_tfpb_moy_pct": 23.894362013093655,
+        "tfpb_reel_2025_md_eur": 1.277436863,
+        "tfpb_eff_pct_vt": 0.36804522271572715,
+        "lvt_equiv_md_eur": 1.5874890532458978,
+        "tfpb_par_log_eur": 1553.911992535988,
+        "lvt_par_log_eur": 1931.068649502721,
+        "shift_lvt_vs_rei_pct": 24.271429706338267
+      },
+      {
+        "dep": "93",
+        "n_communes": 39,
+        "taux_vote_tfpb_moy_pct": 40.10078076093003,
+        "tfpb_reel_2025_md_eur": 1.237000523,
+        "tfpb_eff_pct_vt": 0.6913829366449631,
+        "lvt_equiv_md_eur": 0.557680007179558,
+        "tfpb_par_log_eur": 1707.6137495289224,
+        "lvt_par_log_eur": 769.8477327945329,
+        "shift_lvt_vs_rei_pct": -54.91675251461814
+      },
+      {
+        "dep": "94",
+        "n_communes": 47,
+        "taux_vote_tfpb_moy_pct": 37.53838848656527,
+        "tfpb_reel_2025_md_eur": 1.065355172,
+        "tfpb_eff_pct_vt": 0.5039829739259273,
+        "lvt_equiv_md_eur": 0.7951037627812764,
+        "tfpb_par_log_eur": 1624.2349156594178,
+        "lvt_par_log_eur": 1212.2110325489948,
+        "shift_lvt_vs_rei_pct": -25.36725932548659
+      },
+      {
+        "dep": "78",
+        "n_communes": 259,
+        "taux_vote_tfpb_moy_pct": 32.11815743674301,
+        "tfpb_reel_2025_md_eur": 1.017646649,
+        "tfpb_eff_pct_vt": 0.44521102299206755,
+        "lvt_equiv_md_eur": 0.7393241401274339,
+        "tfpb_par_log_eur": 1575.5556210974814,
+        "lvt_par_log_eur": 1144.6471188555356,
+        "shift_lvt_vs_rei_pct": -27.349621712611384
+      },
+      {
+        "dep": "91",
+        "n_communes": 194,
+        "taux_vote_tfpb_moy_pct": 39.80838596165393,
+        "tfpb_reel_2025_md_eur": 0.981825636,
+        "tfpb_eff_pct_vt": 0.6089839530729395,
+        "lvt_equiv_md_eur": 0.4013052290565514,
+        "tfpb_par_log_eur": 1723.8620595206742,
+        "lvt_par_log_eur": 704.6005250751494,
+        "shift_lvt_vs_rei_pct": -59.12662958246984
+      },
+      {
+        "dep": "95",
+        "n_communes": 181,
+        "taux_vote_tfpb_moy_pct": 41.24689688339046,
+        "tfpb_reel_2025_md_eur": 0.866823683,
+        "tfpb_eff_pct_vt": 0.6047079443150661,
+        "lvt_equiv_md_eur": 0.3721904823636246,
+        "tfpb_par_log_eur": 1706.5373142262026,
+        "lvt_par_log_eur": 732.7406468119939,
+        "shift_lvt_vs_rei_pct": -57.062723404659835
+      },
+      {
+        "dep": "77",
+        "n_communes": 505,
+        "taux_vote_tfpb_moy_pct": 47.09599276229071,
+        "tfpb_reel_2025_md_eur": 1.025290803,
+        "tfpb_eff_pct_vt": 0.5499625012231716,
+        "lvt_equiv_md_eur": 0.3900913751353124,
+        "tfpb_par_log_eur": 1587.6978298842316,
+        "lvt_par_log_eur": 604.069818969098,
+        "shift_lvt_vs_rei_pct": -61.95309916036451
+      }
+    ]
+  }
+}

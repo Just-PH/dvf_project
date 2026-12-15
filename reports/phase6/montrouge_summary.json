@@ -1,0 +1,282 @@
+{
+  "commune": "Montrouge (92049)",
+  "n_appts_used": 7604,
+  "n_parcels_appts": 678,
+  "dirac_sigma_tx": {
+    "n_pairs": 570.0,
+    "sigma_tx": 0.10704665920471595,
+    "sigma_tx_mad_pct": 10.7,
+    "sigma_tx_trim_pct": 12.76
+  },
+  "micro_regressions": {
+    "global_montrouge": {
+      "n_obs": 7604,
+      "n_parcels": 678,
+      "r2": 0.0534,
+      "params": {
+        "noise_lden_per_10db": {
+          "coef": -0.0005,
+          "se": 0.0147,
+          "t": -0.03,
+          "pct_effect": -0.05
+        },
+        "open_space_50m_per_10pp": {
+          "coef": -0.0141,
+          "se": 0.0051,
+          "t": -2.78,
+          "pct_effect": -1.4
+        },
+        "near_periph_150m": {
+          "coef": -0.0091,
+          "se": 0.0433,
+          "t": -0.21,
+          "pct_effect": -0.91
+        },
+        "dist_mairie_m4_per_500m": {
+          "coef": -0.0989,
+          "se": 0.0212,
+          "t": -4.67,
+          "pct_effect": -9.42
+        },
+        "nbr_height_mean_per_10m": {
+          "coef": -0.0745,
+          "se": 0.024,
+          "t": -3.1,
+          "pct_effect": -7.18
+        },
+        "log_unit_area": {
+          "coef": 0.0881,
+          "se": 0.0211,
+          "t": 4.17,
+          "pct_effect": 9.21
+        }
+      }
+    },
+    "within_250m_fe": {
+      "n_obs": 7604,
+      "n_parcels": 678,
+      "r2": 0.0206,
+      "params": {
+        "noise_lden_per_10db": {
+          "coef": -0.0225,
+          "se": 0.0126,
+          "t": -1.79,
+          "pct_effect": -2.22
+        },
+        "open_space_50m_per_10pp": {
+          "coef": -0.0096,
+          "se": 0.0051,
+          "t": -1.89,
+          "pct_effect": -0.95
+        },
+        "near_periph_150m": {
+          "coef": -0.0445,
+          "se": 0.0477,
+          "t": -0.93,
+          "pct_effect": -4.35
+        },
+        "dist_mairie_m4_per_500m": {
+          "coef": -0.0892,
+          "se": 0.0751,
+          "t": -1.19,
+          "pct_effect": -8.54
+        },
+        "nbr_height_mean_per_10m": {
+          "coef": -0.031,
+          "se": 0.019,
+          "t": -1.63,
+          "pct_effect": -3.06
+        },
+        "log_unit_area": {
+          "coef": 0.0829,
+          "se": 0.0188,
+          "t": 4.42,
+          "pct_effect": 8.65
+        }
+      }
+    }
+  },
+  "cama_metrics": {
+    "total_eur": {
+      "P3_smooth_rbf": {
+        "n": 7604.0,
+        "median_ratio": 0.916,
+        "mdape_pct": 14.41,
+        "cod_pct": 17.08,
+        "prd": 1.0599,
+        "prb": -0.0988,
+        "sigma_obs_mad_pct": 18.18,
+        "sigma_obs_trim_pct": 19.13,
+        "sigma_tx_pct": 10.7,
+        "sigma_fund_mad_pct": 14.7,
+        "cod_denoised_pct": 14.15,
+        "cod_fund_normal_pct": 11.73
+      },
+      "P6_micro_noise_open": {
+        "n": 7604.0,
+        "median_ratio": 0.9787,
+        "mdape_pct": 11.17,
+        "cod_pct": 15.99,
+        "prd": 1.0436,
+        "prb": -0.0618,
+        "sigma_obs_mad_pct": 16.43,
+        "sigma_obs_trim_pct": 18.13,
+        "sigma_tx_pct": 10.7,
+        "sigma_fund_mad_pct": 12.47,
+        "cod_denoised_pct": 12.91,
+        "cod_fund_normal_pct": 9.95
+      },
+      "P6_isotropic_graph": {
+        "n": 7604.0,
+        "median_ratio": 0.9804,
+        "mdape_pct": 11.19,
+        "cod_pct": 15.99,
+        "prd": 1.0433,
+        "prb": -0.0612,
+        "sigma_obs_mad_pct": 16.36,
+        "sigma_obs_trim_pct": 18.13,
+        "sigma_tx_pct": 10.7,
+        "sigma_fund_mad_pct": 12.37,
+        "cod_denoised_pct": 12.9,
+        "cod_fund_normal_pct": 9.87
+      },
+      "P6_anisotropic_graph_cal": {
+        "n": 7604.0,
+        "median_ratio": 1.0013,
+        "mdape_pct": 11.07,
+        "cod_pct": 16.06,
+        "prd": 1.0429,
+        "prb": -0.0589,
+        "sigma_obs_mad_pct": 16.52,
+        "sigma_obs_trim_pct": 18.23,
+        "sigma_tx_pct": 10.7,
+        "sigma_fund_mad_pct": 12.58,
+        "cod_denoised_pct": 13.0,
+        "cod_fund_normal_pct": 10.04
+      }
+    },
+    "implied_land_eur": {
+      "P3_smooth_rbf": {
+        "n": 7604.0,
+        "median_ratio": 0.8794,
+        "mdape_pct": 20.76,
+        "cod_pct": 29.74,
+        "prd": 1.1466,
+        "prb": -0.1653,
+        "sigma_obs_mad_pct": 26.31,
+        "sigma_obs_trim_pct": 29.74,
+        "sigma_tx_pct": 16.47,
+        "sigma_fund_mad_pct": 20.51,
+        "cod_denoised_pct": 24.76,
+        "cod_fund_normal_pct": 16.37
+      },
+      "P6_micro_noise_open": {
+        "n": 7604.0,
+        "median_ratio": 0.97,
+        "mdape_pct": 16.1,
+        "cod_pct": 27.94,
+        "prd": 1.1196,
+        "prb": -0.1164,
+        "sigma_obs_mad_pct": 23.86,
+        "sigma_obs_trim_pct": 28.37,
+        "sigma_tx_pct": 16.47,
+        "sigma_fund_mad_pct": 17.26,
+        "cod_denoised_pct": 22.76,
+        "cod_fund_normal_pct": 13.77
+      },
+      "P6_isotropic_graph": {
+        "n": 7604.0,
+        "median_ratio": 0.9724,
+        "mdape_pct": 16.07,
+        "cod_pct": 27.93,
+        "prd": 1.1192,
+        "prb": -0.1158,
+        "sigma_obs_mad_pct": 23.85,
+        "sigma_obs_trim_pct": 28.39,
+        "sigma_tx_pct": 16.47,
+        "sigma_fund_mad_pct": 17.25,
+        "cod_denoised_pct": 22.75,
+        "cod_fund_normal_pct": 13.76
+      },
+      "P6_anisotropic_graph": {
+        "n": 7604.0,
+        "median_ratio": 0.9708,
+        "mdape_pct": 16.16,
+        "cod_pct": 28.0,
+        "prd": 1.1189,
+        "prb": -0.1149,
+        "sigma_obs_mad_pct": 23.9,
+        "sigma_obs_trim_pct": 28.45,
+        "sigma_tx_pct": 16.47,
+        "sigma_fund_mad_pct": 17.33,
+        "cod_denoised_pct": 22.83,
+        "cod_fund_normal_pct": 13.82
+      }
+    }
+  },
+  "houses_crosscheck": {
+    "n_houses": 210,
+    "median_house_land_share_pct": 75.0,
+    "median_house_p_sol_m2": 5289.0,
+    "median_house_p_sol_quiet_m2": 5325.0,
+    "median_house_p_sol_loud_m2": 5211.0
+  },
+  "micro_zones": {
+    "mairie_centre_calme": {
+      "n_parcels": 86,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 58.5,
+      "median_cf_graph_m2": 5388.0,
+      "median_psol_graph_m2": 23731.0
+    },
+    "allees_jean_jaures": {
+      "n_parcels": 41,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 62.2,
+      "median_cf_graph_m2": 5474.0,
+      "median_psol_graph_m2": 23096.0
+    },
+    "bordure_peripherique": {
+      "n_parcels": 8,
+      "median_lden_db": 53.8,
+      "median_open50_pct": 17.2,
+      "median_cf_graph_m2": 4542.0,
+      "median_psol_graph_m2": 20437.0
+    },
+    "rn20_aristide_briand": {
+      "n_parcels": 18,
+      "median_lden_db": 72.5,
+      "median_open50_pct": 57.7,
+      "median_cf_graph_m2": 4212.0,
+      "median_psol_graph_m2": 18955.0
+    },
+    "vieux_montrouge_moulin": {
+      "n_parcels": 40,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 61.7,
+      "median_cf_graph_m2": 4684.0,
+      "median_psol_graph_m2": 21028.0
+    },
+    "ferry_buffalo_ouest": {
+      "n_parcels": 49,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 62.5,
+      "median_cf_graph_m2": 4193.0,
+      "median_psol_graph_m2": 17013.0
+    },
+    "metro_barbara_sud": {
+      "n_parcels": 148,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 48.2,
+      "median_cf_graph_m2": 4918.0,
+      "median_psol_graph_m2": 22130.0
+    },
+    "fort_montrouge_est": {
+      "n_parcels": 25,
+      "median_lden_db": 50.0,
+      "median_open50_pct": 58.1,
+      "median_cf_graph_m2": 4450.0,
+      "median_psol_graph_m2": 20025.0
+    }
+  }
+}

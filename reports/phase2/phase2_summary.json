@@ -1,0 +1,792 @@
+{
+  "benchmark": {
+    "M1_2000_lin": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.9456719742447895,
+        "mean_ratio": 1.0953179936041268,
+        "mdape_pct": 22.108128985330733,
+        "cod_pct": 41.692681414193366,
+        "prd": 1.5318885982874868,
+        "prb": -0.16544932883682598,
+        "r2_log": 0.44341216257484073
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 1.0412172834331495,
+        "mean_ratio": 1.4451255063271966,
+        "mdape_pct": 40.84756897268246,
+        "cod_pct": 79.11142022720362,
+        "prd": 2.336135944273987,
+        "prb": -0.4711476951911183,
+        "r2_log": 0.3376602768109408
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9386017623148188,
+        "mean_ratio": 1.0522468602386141,
+        "mdape_pct": 20.66608829688976,
+        "cod_pct": 36.01430243468955,
+        "prd": 1.3913074304409048,
+        "prb": -0.18705260900231266,
+        "r2_log": 0.40686565916886697
+      },
+      "house_total": null,
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 80.03931283321664,
+          "median_log_halfwidth": 0.47747954172554624,
+          "median_mult_factor": 1.6120062830097133,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 80.05504189987322,
+              "median_log_halfwidth": 0.47747954172554624,
+              "median_mult_factor": 1.6120062830097133
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 82.45614035087719,
+              "median_log_halfwidth": 1.3964421566764829,
+              "median_mult_factor": 4.040797836171483
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 79.90299451708141,
+              "median_log_halfwidth": 1.06996568755563,
+              "median_mult_factor": 2.915279467896269
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 89.99407614841941,
+          "median_log_halfwidth": 0.8231921066554408,
+          "median_mult_factor": 2.2777590951732414,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 89.9996907758434,
+              "median_log_halfwidth": 0.8231921066554408,
+              "median_mult_factor": 2.2777590951732414
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 89.47368421052632,
+              "median_log_halfwidth": 1.768205287367435,
+              "median_mult_factor": 5.860326316027261
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 89.96204133277098,
+              "median_log_halfwidth": 1.5625402960070038,
+              "median_mult_factor": 4.770925427338651
+            }
+          }
+        }
+      },
+      "c2020_mean": null,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": null,
+      "gamma_t0_mean": null
+    },
+    "M2_houses_clean": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.8600847812436623,
+        "mean_ratio": 0.9827578385171465,
+        "mdape_pct": 24.14477954620617,
+        "cod_pct": 41.08994604999661,
+        "prd": 1.4974579162468973,
+        "prb": -0.12449183113414158,
+        "r2_log": 0.4178025517994042
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9355573732138431,
+        "mean_ratio": 1.2746448500336793,
+        "mdape_pct": 37.07309356159666,
+        "cod_pct": 76.51339147368483,
+        "prd": 2.2649366155882866,
+        "prb": -0.43978221729406286,
+        "r2_log": 0.3533892040855321
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.8551001129328485,
+        "mean_ratio": 0.9463572149355672,
+        "mdape_pct": 23.062840472684364,
+        "cod_pct": 35.73063879136379,
+        "prd": 1.360428797779666,
+        "prb": -0.12431638913559394,
+        "r2_log": 0.3646129328867599
+      },
+      "house_total": {
+        "n": 462357.0,
+        "median_ratio": 0.9750328889276937,
+        "mean_ratio": 1.0402134884193468,
+        "mdape_pct": 14.643736641276705,
+        "cod_pct": 22.47206574862128,
+        "prd": 1.0962236184664154,
+        "prb": -0.14612634048677936,
+        "r2_log": 0.6512322892912034
+      },
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 79.98815229683882,
+          "median_log_halfwidth": 0.5404176454787539,
+          "median_mult_factor": 1.7167236943728021,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 79.98392034385726,
+              "median_log_halfwidth": 0.5404176454787539,
+              "median_mult_factor": 1.7167236943728021
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 84.21052631578947,
+              "median_log_halfwidth": 1.4563353799675163,
+              "median_mult_factor": 4.29020870082466
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 79.9662589624631,
+              "median_log_halfwidth": 1.068911649091043,
+              "median_mult_factor": 2.9122082700667486
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 90.0156174268943,
+          "median_log_halfwidth": 0.892614857958067,
+          "median_mult_factor": 2.44150550177627,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 90.00587525897524,
+              "median_log_halfwidth": 0.892614857958067,
+              "median_mult_factor": 2.44150550177627
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 89.47368421052632,
+              "median_log_halfwidth": 1.7749872054437235,
+              "median_mult_factor": 5.900205645322908
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 90.08857022353438,
+              "median_log_halfwidth": 1.555906892553358,
+              "median_mult_factor": 4.739382687653033
+            }
+          }
+        }
+      },
+      "c2020_mean": 1760.0,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": null,
+      "gamma_t0_mean": null
+    },
+    "M3_joint_strict": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.9787017187249338,
+        "mean_ratio": 1.124132809468489,
+        "mdape_pct": 18.52690766533952,
+        "cod_pct": 37.417748923074434,
+        "prd": 1.3880971392902672,
+        "prb": -0.12292553201406374,
+        "r2_log": 0.5664828721888537
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 1.0091215059978316,
+        "mean_ratio": 1.3072665896194315,
+        "mdape_pct": 33.80495676890381,
+        "cod_pct": 65.05865971978906,
+        "prd": 1.9283279343732682,
+        "prb": -0.34542678336847804,
+        "r2_log": 0.4993898892323687
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9767852071807032,
+        "mean_ratio": 1.10004922489968,
+        "mdape_pct": 17.344660805773813,
+        "cod_pct": 33.3428871638939,
+        "prd": 1.2772556373404365,
+        "prb": -0.11557288044958766,
+        "r2_log": 0.5340367507163504
+      },
+      "house_total": {
+        "n": 462357.0,
+        "median_ratio": 0.973394204052213,
+        "mean_ratio": 1.037578848528366,
+        "mdape_pct": 15.052029680293543,
+        "cod_pct": 22.636735514699318,
+        "prd": 1.104163986561427,
+        "prb": -0.17318858639377088,
+        "r2_log": 0.6515705388428488
+      },
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 79.98545963702945,
+          "median_log_halfwidth": 0.4221539368400879,
+          "median_mult_factor": 1.5252432977463244,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 79.97773586072545,
+              "median_log_halfwidth": 0.4221539368400879,
+              "median_mult_factor": 1.5252432977463244
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 82.45614035087719,
+              "median_log_halfwidth": 1.4975284466602845,
+              "median_mult_factor": 4.470626013847439
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 80.00843525938423,
+              "median_log_halfwidth": 0.9142722980121664,
+              "median_mult_factor": 2.4949590045144707
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 90.03715870536917,
+          "median_log_halfwidth": 0.7483732568835083,
+          "median_mult_factor": 2.113559000991103,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 90.0522588824639,
+              "median_log_halfwidth": 0.7483732568835083,
+              "median_mult_factor": 2.113559000991103
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 85.96491228070175,
+              "median_log_halfwidth": 1.6456475748735018,
+              "median_mult_factor": 5.1843660853547275
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 89.98312948123154,
+              "median_log_halfwidth": 1.3240936194520028,
+              "median_mult_factor": 3.758776928275362
+            }
+          }
+        }
+      },
+      "c2020_mean": 1708.543678342945,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": 0.29343969184747837,
+      "gamma_t0_mean": 0.3600063591140406
+    },
+    "M3_joint_ipw": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.9691741478977949,
+        "mean_ratio": 1.1238508631051654,
+        "mdape_pct": 20.08715532366196,
+        "cod_pct": 39.104452546298226,
+        "prd": 1.3751725297825625,
+        "prb": -0.09048857514477526,
+        "r2_log": 0.5574674354527
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9839126451314546,
+        "mean_ratio": 1.2733125645039518,
+        "mdape_pct": 32.01713995583053,
+        "cod_pct": 63.18362159998362,
+        "prd": 1.8283431807839092,
+        "prb": -0.294441565095794,
+        "r2_log": 0.5325398196405464
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9677740817817027,
+        "mean_ratio": 1.1039864761705556,
+        "mdape_pct": 19.0349913337593,
+        "cod_pct": 35.62632256433612,
+        "prd": 1.274382381044132,
+        "prb": -0.07259761680303065,
+        "r2_log": 0.5104187774333417
+      },
+      "house_total": {
+        "n": 462357.0,
+        "median_ratio": 0.9749818302171002,
+        "mean_ratio": 1.0392135290113245,
+        "mdape_pct": 15.335190709035128,
+        "cod_pct": 22.874772074785803,
+        "prd": 1.1048881055544495,
+        "prb": -0.1718653149820309,
+        "r2_log": 0.6474676917296925
+      },
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 80.0231568743605,
+          "median_log_halfwidth": 0.45470024765539985,
+          "median_mult_factor": 1.5757009921706018,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 80.00865827638455,
+              "median_log_halfwidth": 0.45470024765539985,
+              "median_mult_factor": 1.5757009921706018
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 82.45614035087719,
+              "median_log_halfwidth": 1.5295560599023885,
+              "median_mult_factor": 4.6161270834448
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 80.09278785322648,
+              "median_log_halfwidth": 0.8881824136967631,
+              "median_mult_factor": 2.4307076129246608
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 89.99676880822877,
+          "median_log_halfwidth": 0.7711960243216335,
+          "median_mult_factor": 2.1623509321144483,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 90.01205974210706,
+              "median_log_halfwidth": 0.7711960243216335,
+              "median_mult_factor": 2.1623509321144483
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 94.73684210526315,
+              "median_log_halfwidth": 1.9000710120822075,
+              "median_mult_factor": 6.686369238422968
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 89.8355124420076,
+              "median_log_halfwidth": 1.267996393483881,
+              "median_mult_factor": 3.5537251576003284
+            }
+          }
+        }
+      },
+      "c2020_mean": 1711.2870418123628,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": 0.2995156022021602,
+      "gamma_t0_mean": 0.43541453804686137
+    },
+    "M3_joint_shift": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.9696991632392165,
+        "mean_ratio": 1.1241300630844226,
+        "mdape_pct": 20.092747569402686,
+        "cod_pct": 39.096950412024235,
+        "prd": 1.3748445585129525,
+        "prb": -0.09002384009616536,
+        "r2_log": 0.5573679880452646
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.9848926367187254,
+        "mean_ratio": 1.2749037885271643,
+        "mdape_pct": 32.14828048632078,
+        "cod_pct": 63.20936815289523,
+        "prd": 1.8281539489392529,
+        "prb": -0.29402118531289345,
+        "r2_log": 0.5324680516421305
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9682065085810011,
+        "mean_ratio": 1.104082282186149,
+        "mdape_pct": 19.02044084033897,
+        "cod_pct": 35.61353548188374,
+        "prd": 1.2746646846020575,
+        "prb": -0.07230289594249387,
+        "r2_log": 0.5102963748033976
+      },
+      "house_total": {
+        "n": 462357.0,
+        "median_ratio": 0.9743998054862779,
+        "mean_ratio": 1.0384900885579849,
+        "mdape_pct": 15.336382979245544,
+        "cod_pct": 22.867614910022112,
+        "prd": 1.1052856294955116,
+        "prb": -0.17355319677770217,
+        "r2_log": 0.6474512797486482
+      },
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 80.03662017340729,
+          "median_log_halfwidth": 0.45509902608962316,
+          "median_mult_factor": 1.5763294730490456,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 80.02411948421411,
+              "median_log_halfwidth": 0.45509902608962316,
+              "median_mult_factor": 1.5763294730490456
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 82.45614035087719,
+              "median_log_halfwidth": 1.532263108829659,
+              "median_mult_factor": 4.628640094339146
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 80.09278785322648,
+              "median_log_halfwidth": 0.8867890578176132,
+              "median_mult_factor": 2.427323130623418
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 89.97253486994452,
+          "median_log_halfwidth": 0.7716525736445927,
+          "median_mult_factor": 2.1633383773600827,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 89.98732180957977,
+              "median_log_halfwidth": 0.7716525736445927,
+              "median_mult_factor": 2.1633383773600827
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 94.73684210526315,
+              "median_log_halfwidth": 1.9049633438084084,
+              "median_mult_factor": 6.719161324255866
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 89.81442429354702,
+              "median_log_halfwidth": 1.2687114446178112,
+              "median_mult_factor": 3.556267161527032
+            }
+          }
+        }
+      },
+      "c2020_mean": 1714.2317007530182,
+      "delta_tab_mean": 0.01132474609005308,
+      "gamma_h0_mean": 0.2943194309965302,
+      "gamma_t0_mean": 0.4378721457150222
+    },
+    "M4_tab_only_gbdt": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 0.9721734416726882,
+        "mean_ratio": 1.1156838571973333,
+        "mdape_pct": 16.785824585346056,
+        "cod_pct": 35.82736857761545,
+        "prd": 1.3166412522886686,
+        "prb": -0.10115001989034399,
+        "r2_log": 0.5963413189143607
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 0.980991387153843,
+        "mean_ratio": 1.3065006170274769,
+        "mdape_pct": 28.691733039569478,
+        "cod_pct": 63.549672117498304,
+        "prd": 1.6403662885488342,
+        "prb": -0.20870086838156607,
+        "r2_log": 0.5727966289220964
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 0.9715662353251378,
+        "mean_ratio": 1.0909424550251001,
+        "mdape_pct": 15.86105374225527,
+        "cod_pct": 31.93445395090707,
+        "prd": 1.251328819251742,
+        "prb": -0.11775303972920091,
+        "r2_log": 0.5538924153222635
+      },
+      "house_total": null,
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 80.0231568743605,
+          "median_log_halfwidth": 0.4085484067283806,
+          "median_mult_factor": 1.5046320853117847,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 80.02102724264819,
+              "median_log_halfwidth": 0.4085484067283806,
+              "median_mult_factor": 1.5046320853117847
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 85.96491228070175,
+              "median_log_halfwidth": 1.59475310483167,
+              "median_mult_factor": 4.927112441679548
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 79.9662589624631,
+              "median_log_halfwidth": 0.8076162439429553,
+              "median_mult_factor": 2.2425559039616885
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 90.00484678765685,
+          "median_log_halfwidth": 0.7435788959990793,
+          "median_mult_factor": 2.103450088640325,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 90.00587525897524,
+              "median_log_halfwidth": 0.7435788959990793,
+              "median_mult_factor": 2.103450088640325
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 89.47368421052632,
+              "median_log_halfwidth": 1.70712735373119,
+              "median_mult_factor": 5.513101517998326
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 90.00421762969212,
+              "median_log_halfwidth": 1.1603160755257667,
+              "median_mult_factor": 3.190941695313512
+            }
+          }
+        }
+      },
+      "c2020_mean": null,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": null,
+      "gamma_t0_mean": null
+    },
+    "M4_joint_gbdt": {
+      "tab_all": {
+        "n": 37138.0,
+        "median_ratio": 1.04828594468716,
+        "mean_ratio": 1.178407165215462,
+        "mdape_pct": 22.226868405605327,
+        "cod_pct": 40.45334356298197,
+        "prd": 1.748390040288239,
+        "prb": -0.45448645506916646,
+        "r2_log": 0.3520139338694347
+      },
+      "tab_petite_couronne": {
+        "n": 4742.0,
+        "median_ratio": 1.0023114481107371,
+        "mean_ratio": 1.252608580931935,
+        "mdape_pct": 47.026327060592855,
+        "cod_pct": 74.24050046142067,
+        "prd": 2.794431109815126,
+        "prb": -0.8075596031662609,
+        "r2_log": 0.1446955548313955
+      },
+      "tab_grande_couronne": {
+        "n": 32339.0,
+        "median_ratio": 1.0521046245872616,
+        "mean_ratio": 1.171922790945202,
+        "mdape_pct": 19.909388118939408,
+        "cod_pct": 36.0748639891477,
+        "prd": 1.5247042641556299,
+        "prb": -0.4871291050750151,
+        "r2_log": 0.3403113818013006
+      },
+      "house_total": null,
+      "conformal": {
+        "cov_80": {
+          "nominal_pct": 80,
+          "empirical_coverage_pct": 79.99892293607626,
+          "median_log_halfwidth": 0.5075947531945479,
+          "median_mult_factor": 1.6612905717908313,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 79.97155137759361,
+              "median_log_halfwidth": 0.5075947531945479,
+              "median_mult_factor": 1.6612905717908313
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 80.7017543859649,
+              "median_log_halfwidth": 2.2543283687875793,
+              "median_mult_factor": 9.52889125968919
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 80.17714044706875,
+              "median_log_halfwidth": 1.2752633336785397,
+              "median_mult_factor": 3.5796439268010447
+            }
+          }
+        },
+        "cov_90": {
+          "nominal_pct": 90,
+          "empirical_coverage_pct": 89.96445689051646,
+          "median_log_halfwidth": 0.879175724800307,
+          "median_mult_factor": 2.4089132803735946,
+          "by_group": {
+            "grande_couronne": {
+              "n": 32339,
+              "empirical_coverage_pct": 89.99350629271159,
+              "median_log_halfwidth": 0.8776378250449847,
+              "median_mult_factor": 2.405211460472684
+            },
+            "paris": {
+              "n": 57,
+              "empirical_coverage_pct": 96.49122807017544,
+              "median_log_halfwidth": 2.5991294292601355,
+              "median_mult_factor": 13.452021999178163
+            },
+            "petite_couronne": {
+              "n": 4742,
+              "empirical_coverage_pct": 89.68789540278364,
+              "median_log_halfwidth": 1.8797277571434978,
+              "median_mult_factor": 6.551720960145677
+            }
+          }
+        }
+      },
+      "c2020_mean": null,
+      "delta_tab_mean": 0.0,
+      "gamma_h0_mean": null,
+      "gamma_t0_mean": null
+    }
+  },
+  "plu_rdd": {
+    "bw_200m": {
+      "bandwidth_m": 200,
+      "n_obs": 49232,
+      "n_communes": 848,
+      "n_zone_u": 39735,
+      "n_zone_an": 9497,
+      "med_eur_m2_u": 257.14285714285717,
+      "med_eur_m2_an": 12.975778546712803,
+      "tau_log_jump": 1.2636983026904773,
+      "se_cluster": 0.0371119674960609,
+      "multiplier_u_vs_an": 3.5384837022612805,
+      "surf_elasticity_m2": -0.5520880721525998,
+      "n_obs_non_agri_sub": 36960
+    },
+    "bw_300m": {
+      "bandwidth_m": 300,
+      "n_obs": 57378,
+      "n_communes": 882,
+      "n_zone_u": 46339,
+      "n_zone_an": 11039,
+      "med_eur_m2_u": 270.70063694267515,
+      "med_eur_m2_an": 10.5,
+      "tau_log_jump": 1.4065853791671323,
+      "se_cluster": 0.03759420906951992,
+      "multiplier_u_vs_an": 4.081993120935631,
+      "surf_elasticity_m2": -0.5514910725062357,
+      "n_obs_non_agri_sub": 43160
+    },
+    "bw_500m": {
+      "bandwidth_m": 500,
+      "n_obs": 64558,
+      "n_communes": 903,
+      "n_zone_u": 51542,
+      "n_zone_an": 13016,
+      "med_eur_m2_u": 283.2512315270936,
+      "med_eur_m2_an": 8.30424934254628,
+      "tau_log_jump": 1.5752583997537024,
+      "se_cluster": 0.03593217670727522,
+      "multiplier_u_vs_an": 4.831990041843844,
+      "surf_elasticity_m2": -0.5543417061452058,
+      "n_obs_non_agri_sub": 48244
+    }
+  },
+  "ecb_transmission": {
+    "yoy_land_on_mortgage_lag4m": {
+      "semi_elasticity_per_1pp": -0.05151604479743449,
+      "se_hac": 0.01023149611149898,
+      "t_stat": -5.035045142570754,
+      "r2": 0.329519969904001,
+      "n_quarters": 46
+    },
+    "yoy_house_on_mortgage_lag4m": {
+      "semi_elasticity_per_1pp": -0.03134029360682847,
+      "se_hac": 0.012287970083339806,
+      "t_stat": -2.5504858324256547,
+      "r2": 0.24981249067724642,
+      "n_quarters": 46
+    },
+    "yoy_bt01_on_mortgage_lag4m": {
+      "semi_elasticity_per_1pp": 0.006941781330674729,
+      "se_hac": 0.007304884526399653,
+      "t_stat": 0.9502930957481013,
+      "r2": 0.03836089004913856,
+      "n_quarters": 46
+    },
+    "yoy_land_on_ecb_dfr_lag4m": {
+      "semi_elasticity_per_1pp": -0.02654391302843189,
+      "se_hac": 0.0040422360803245095,
+      "t_stat": -6.56664096331082,
+      "r2": 0.29963054508191866,
+      "n_quarters": 46
+    },
+    "level_land_on_mortgage_lag4m_trend": {
+      "semi_elasticity_per_1pp": -0.043417140129385606,
+      "se_hac": 0.010212074317775379,
+      "t_stat": -4.25154956557775,
+      "r2": 0.6218360821037039,
+      "n_quarters": 50
+    },
+    "spatial_rate_interactions_m3": {
+      "rate_x_petite_couronne": 0.0019700713402845457,
+      "rate_x_log_dist_cbd": 0.017148389838834308
+    },
+    "lvt_capitalization": [
+      {
+        "lvt_rate_pct": 0.5,
+        "empirical_vl_change_pct": -2.5429114595921565,
+        "perpetuity_vl_change_pct": -12.49999999999999,
+        "empirical_net_tax_base_share": 0.9745708854040784,
+        "perpetuity_net_tax_base_share": 0.8750000000000001
+      },
+      {
+        "lvt_rate_pct": 1.0,
+        "empirical_vl_change_pct": -5.021158932271074,
+        "perpetuity_vl_change_pct": -22.22222222222222,
+        "empirical_net_tax_base_share": 0.9497884106772893,
+        "perpetuity_net_tax_base_share": 0.7777777777777778
+      },
+      {
+        "lvt_rate_pct": 1.5,
+        "empirical_vl_change_pct": -7.4363867659701715,
+        "perpetuity_vl_change_pct": -29.999999999999993,
+        "empirical_net_tax_base_share": 0.9256361323402983,
+        "perpetuity_net_tax_base_share": 0.7000000000000001
+      },
+      {
+        "lvt_rate_pct": 2.0,
+        "empirical_vl_change_pct": -9.790197494310881,
+        "perpetuity_vl_change_pct": -36.36363636363637,
+        "empirical_net_tax_base_share": 0.9020980250568912,
+        "perpetuity_net_tax_base_share": 0.6363636363636364
+      }
+    ]
+  }
+}

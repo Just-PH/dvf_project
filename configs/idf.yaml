@@ -1,0 +1,104 @@
+# Configuration Île-de-France — Étude de faisabilité LVT & estimation du foncier nu
+project:
+  name: lvt_idf
+  region: Ile-de-France
+  crs_metric: "EPSG:2154"  # RGF93 / Lambert-93
+  crs_wgs84: "EPSG:4326"
+  cbd_reference:
+    name: "Notre-Dame / Chatelet (Paris)"
+    lon: 2.3488
+    lat: 48.8534
+
+departments:
+  - "75"  # Paris
+  - "77"  # Seine-et-Marne
+  - "78"  # Yvelines
+  - "91"  # Essonne
+  - "92"  # Hauts-de-Seine
+  - "93"  # Seine-Saint-Denis
+  - "94"  # Val-de-Marne
+  - "95"  # Val-d'Oise
+
+rings:
+  paris: ["75"]
+  petite_couronne: ["92", "93", "94"]
+  grande_couronne: ["77", "78", "91", "95"]
+
+# Millésimes DGFiP DVF (toujours la version la plus récente consolidée par année)
+dvf_sources:
+  2014: "https://data.cquest.org/dgfip_dvf/201910/valeursfoncieres-2014.txt.gz"
+  2015: "https://data.cquest.org/dgfip_dvf/201910/valeursfoncieres-2015.txt.gz"
+  2016: "https://data.cquest.org/dgfip_dvf/202110/valeursfoncieres-2016.txt"
+  2017: "https://data.cquest.org/dgfip_dvf/202204/valeursfoncieres-2017.txt"
+  2018: "https://data.cquest.org/dgfip_dvf/202304/valeursfoncieres-2018.txt"
+  2019: "https://data.cquest.org/dgfip_dvf/202404/valeursfoncieres-2019.txt"
+  2020: "https://data.cquest.org/dgfip_dvf/202504/valeursfoncieres-2020.txt.zip"
+  2021: "https://data.cquest.org/dgfip_dvf/202504/valeursfoncieres-2021.txt.zip"
+  2022: "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171615/valeursfoncieres-2022.txt.zip"
+  2023: "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171627/valeursfoncieres-2023.txt.zip"
+  2024: "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171636/valeursfoncieres-2024.txt.zip"
+  2025: "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171642/valeursfoncieres-2025.txt.zip"
+  2026_s1: "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171648/valeursfoncieres-2026-s1.txt.zip"
+
+cadastre:
+  etalab_parcelles_url: "https://cadastre.data.gouv.fr/data/etalab-cadastre/latest/geojson/departements/{dep}/cadastre-{dep}-parcelles.json.gz"
+
+enrichment:
+  bdnb_dep_csv_url: "https://open-data.s3.fr-par.scw.cloud/bdnb_millesime_2026-02-b/millesime_2026-02-b_dep{dep}/open_data_millesime_2026-02-b_dep{dep}_csv.zip"
+  insee_bt01_url: "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001710986?startPeriod=2013"
+  insee_icc_url: "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/000008630?startPeriod=2013"
+  idfm_gares_url: "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/emplacement-des-gares-idf/exports/csv?use_labels=false"
+  filosofi_200m_csv_url: "https://www.insee.fr/fr/statistiques/fichier/7655475/Filosofi2019_carreaux_200m_csv.zip"
+  gpu_wfs_url: "https://data.geopf.fr/wfs/ows"
+  idf_bbox_wgs84: [1.44, 48.12, 3.56, 49.25]
+  ecb_dfr_url: "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2013-01&format=csvdata"
+  ecb_mro_url: "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?startPeriod=2013-01&format=csvdata"
+  ecb_fr_mortgage_url: "https://data-api.ecb.europa.eu/service/data/MIR/M.FR.B.A2C.AM.R.A.2250.EUR.N?startPeriod=2013-01&format=csvdata"
+  ecb_fr_oat10y_url: "https://data-api.ecb.europa.eu/service/data/IRS/M.FR.L.L40.CI.0000.EUR.N.Z?startPeriod=2013-01&format=csvdata"
+  idfm_gtfs_url: "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip"
+  sitadel_pc_logements_url: "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/8b35affb-55fc-4c1f-915b-7750f974446a/csv"
+  sitadel_pd_demolir_url: "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/1a9a2f0c-56fe-4e69-84a7-fbbda2121f02/csv"
+  ips_colleges_url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-ips-colleges-ap2022/exports/csv?delimiter=%3B"
+  annuaire_education_idf_url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-annuaire-education/exports/csv?delimiter=%3B&where=code_region%3D%2711%27"
+  paris_noise_wfs_url: "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_3954051/fr-120066022-orphan-63989501-bf01-4322-b948-5cd1b8b03e05.internet.map"
+  dep92_noise_wfs_url: "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_3954051/fr-120066022-orphan-9fefedd4-54ef-4693-9e99-ef08280ef134.internet.map"
+  dep93_noise_wfs_url: "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_3954051/fr-120066022-orphan-a87ab20c-d686-4b3a-af87-49b97a8a1f6f.internet.map"
+  dep94_noise_wfs_url: "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_3954051/fr-120066022-orphan-142e9f08-6a20-4cd8-946f-14a9825d54d6.internet.map"
+  paris_espaces_verts_url: "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/espaces_verts/exports/geojson"
+
+paths:
+  raw_dvf: "data/raw/dvf"
+  raw_cadastre: "data/raw/cadastre"
+  raw_bdnb: "data/raw/bdnb"
+  raw_context: "data/raw/context"
+  interim: "data/interim"
+  processed: "data/processed"
+  reports_phase0: "reports/phase0"
+  reports_phase1: "reports/phase1"
+  reports_phase2: "reports/phase2"
+  reports_phase3: "reports/phase3"
+  reports_phase4: "reports/phase4"
+  reports_phase5: "reports/phase5"
+  reports_phase6: "reports/phase6"
+  reports_phase7: "reports/phase7_metropole"
+  reports_phase8_longitudinal: "reports/phase8_longitudinal"
+  reports_phase8_audit: "reports/phase8_audit"
+
+cleaning:
+  # Filtrage économique minimal (sans fuite de données sur les prix de marché)
+  allowed_natures:
+    - "Vente"
+    - "Vente terrain à bâtir"
+  min_valeur_fonciere: 5000.0        # Écarte les cessions symboliques (1 € / 1 000 €)
+  max_valeur_fonciere: 50000000.0    # Écarte les transactions institutionnelles extrêmes
+  min_surface_bati: 9.0              # Seuil légal logement décent (9 m²)
+  min_surface_terrain_tab: 50.0      # Seuil minimal d'un terrain à bâtir exploitable (50 m²)
+  max_surface_terrain_tab: 20000.0   # Écarte les grands domaines > 2 ha pour les TAB standards
+  # Codes nature_culture considérés comme terrains à bâtir / foncier urbanisable
+  tab_nature_culture:
+    - "AB"   # Terrains à bâtir (explicitement classés)
+  urban_bare_land_nature_culture:
+    - "AB"   # Terrains à bâtir
+    - "S"    # Sols (terrains nus déjà classés en sol, ex. division parcellaire)
+    - "J"    # Jardins (terrains détachés en zone urbaine)
+    - "AG"   # Terrains d'agrément

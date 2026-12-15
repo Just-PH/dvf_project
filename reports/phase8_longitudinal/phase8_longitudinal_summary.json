@@ -1,0 +1,906 @@
+{
+  "macro_price_vs_rent": {
+    "n_quarters": 48,
+    "n_house_rs_pairs": 46458,
+    "n_exact_lot_appt_rs_pairs": 113729,
+    "peak_2022_to_trough_2025_pct": {
+      "tab_observed_hedonic": -16.2,
+      "houses_repeat_sales": -3.45,
+      "appts_exact_lot_repeat_sales": -5.66,
+      "insee_irl_nominal": 8.55,
+      "insee_cpi": 9.95,
+      "insee_irl_deflated_by_cpi": -1.28,
+      "borrowing_capacity_20y": -16.37,
+      "price_to_rent_multiple_tab": -22.8,
+      "price_to_rent_multiple_appts": -13.09
+    },
+    "anil_2018_2024": {
+      "idf_app_idx_2018": {
+        "2018": 100.0,
+        "2022": 102.9,
+        "2023": 104.77,
+        "2024": 111.27
+      },
+      "idf_mai_idx_2018": {
+        "2018": 100.0,
+        "2022": 111.29,
+        "2023": 115.11,
+        "2024": 119.43
+      },
+      "paris_app_idx_2018": {
+        "2018": 100.0,
+        "2022": 95.26,
+        "2023": 96.57,
+        "2024": 105.13
+      },
+      "dvf_appts_rs_idx_2018": {
+        "2018": 100.0,
+        "2022": 119.33,
+        "2023": 115.5,
+        "2024": 110.88
+      },
+      "dvf_tab_idx_2018": {
+        "2018": 100.0,
+        "2022": 114.5,
+        "2023": 105.28,
+        "2024": 98.79
+      },
+      "dvf_houses_rs_idx_2018": {
+        "2018": 100.0,
+        "2022": 122.44,
+        "2023": 120.27,
+        "2024": 115.85
+      },
+      "cpi_idx_2018": {
+        "2018": 100.0,
+        "2022": 108.65,
+        "2023": 113.95,
+        "2024": 116.23
+      }
+    }
+  },
+  "gpe_metro_did": {
+    "stations_matched": [
+      {
+        "station": "Saint-Ouen",
+        "line": "METRO 14",
+        "cohort": "M14_Nord_2020",
+        "open_yr": 2020.95,
+        "x_l93": 650280.1479999963,
+        "y_l93": 6867379.785598519
+      },
+      {
+        "station": "Mairie de Saint-Ouen",
+        "line": "METRO 14",
+        "cohort": "M14_Nord_2020",
+        "open_yr": 2020.95,
+        "x_l93": 651235.3557000033,
+        "y_l93": 6868339.767298528
+      },
+      {
+        "station": "Porte de Clichy",
+        "line": "METRO 14",
+        "cohort": "M14_Nord_2020",
+        "open_yr": 2020.95,
+        "x_l93": 649614.7530999872,
+        "y_l93": 6866327.369598501
+      },
+      {
+        "station": "Barbara",
+        "line": "METRO 4",
+        "cohort": "M4_Sud_2022",
+        "open_yr": 2022.04,
+        "x_l93": 649874.2425999881,
+        "y_l93": 6856842.441198504
+      },
+      {
+        "station": "Bagneux - Lucie Aubrac",
+        "line": "METRO 4",
+        "cohort": "M4_Sud_2022",
+        "open_yr": 2022.04,
+        "x_l93": 649912.7973999844,
+        "y_l93": 6856166.740598499
+      },
+      {
+        "station": "Serge Gainsbourg",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 657990.7676000037,
+        "y_l93": 6864740.995898524
+      },
+      {
+        "station": "Romainville - Carnot",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 658992.2707000119,
+        "y_l93": 6864936.184098522
+      },
+      {
+        "station": "Montreuil - Hôpital",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 660007.3499000042,
+        "y_l93": 6864395.413098506
+      },
+      {
+        "station": "La Dhuys",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 660796.064400007,
+        "y_l93": 6864351.843698485
+      },
+      {
+        "station": "Coteaux Beauclair",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 660937.4559000032,
+        "y_l93": 6864823.526098518
+      },
+      {
+        "station": "Rosny-Bois-Perrier",
+        "line": "METRO 11",
+        "cohort": "M11_Est_2024",
+        "open_yr": 2024.45,
+        "x_l93": 661902.5647999917,
+        "y_l93": 6864873.570998518
+      },
+      {
+        "station": "Hôpital Bicêtre",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 652246.4270999901,
+        "y_l93": 6856834.211198502
+      },
+      {
+        "station": "L’Haÿ-les-Roses",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 652553.9665999883,
+        "y_l93": 6852995.947298483
+      },
+      {
+        "station": "Chevilly-Larue",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 653430.5843999933,
+        "y_l93": 6851236.109798467
+      },
+      {
+        "station": "Thiais - Orly",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 653886.5769000154,
+        "y_l93": 6849834.6698984895
+      },
+      {
+        "station": "Saint-Denis Pleyel",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 652110.0928000013,
+        "y_l93": 6868806.956298527
+      },
+      {
+        "station": "Villejuif - Gustave Roussy",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 652202.8134999893,
+        "y_l93": 6854971.513198496
+      },
+      {
+        "station": "Maison Blanche",
+        "line": "METRO 14",
+        "cohort": "M14_GPE_2024",
+        "open_yr": 2024.48,
+        "x_l93": 652940.2427999849,
+        "y_l93": 6858119.552598504
+      }
+    ],
+    "pooled_stacked_did": {
+      "n_sales": 88754,
+      "n_cells_250m": 1154,
+      "anticipation_m3_m1_vs_early": {
+        "coef": 0.0313,
+        "se": 0.007,
+        "t": 4.46,
+        "pct": 3.18
+      },
+      "post_opening_vs_early": {
+        "coef": 0.0687,
+        "se": 0.0086,
+        "t": 7.99,
+        "pct": 7.11
+      }
+    },
+    "stacked_event_study": [
+      {
+        "rel_year": -6,
+        "coef": -0.0199,
+        "se": 0.0096,
+        "t": -2.08,
+        "pct": -1.97
+      },
+      {
+        "rel_year": -5,
+        "coef": -0.0026,
+        "se": 0.0098,
+        "t": -0.26,
+        "pct": -0.26
+      },
+      {
+        "rel_year": -4,
+        "coef": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "pct": 0.0
+      },
+      {
+        "rel_year": -3,
+        "coef": 0.0043,
+        "se": 0.0106,
+        "t": 0.41,
+        "pct": 0.43
+      },
+      {
+        "rel_year": -2,
+        "coef": 0.0202,
+        "se": 0.0106,
+        "t": 1.91,
+        "pct": 2.04
+      },
+      {
+        "rel_year": -1,
+        "coef": 0.036,
+        "se": 0.0119,
+        "t": 3.02,
+        "pct": 3.66
+      },
+      {
+        "rel_year": 0,
+        "coef": 0.0413,
+        "se": 0.0131,
+        "t": 3.15,
+        "pct": 4.22
+      },
+      {
+        "rel_year": 1,
+        "coef": 0.052,
+        "se": 0.0111,
+        "t": 4.71,
+        "pct": 5.34
+      },
+      {
+        "rel_year": 2,
+        "coef": 0.0572,
+        "se": 0.0157,
+        "t": 3.65,
+        "pct": 5.88
+      },
+      {
+        "rel_year": 3,
+        "coef": 0.0845,
+        "se": 0.0135,
+        "t": 6.25,
+        "pct": 8.82
+      }
+    ],
+    "cohort_results": {
+      "M14_Nord_2020": {
+        "n_sales": 19686,
+        "n_treated": 6292,
+        "n_control": 13394,
+        "min_rel_year": -7,
+        "raw_treated_change_2021_22_to_2024_26_pct": -7.55,
+        "did_vs_early_baseline": {
+          "treated_x_anticipation_m3_m1": {
+            "coef": 0.0392,
+            "se": 0.0194,
+            "t": 2.02,
+            "pct": 4.0
+          },
+          "treated_x_post_opening": {
+            "coef": 0.1037,
+            "se": 0.0187,
+            "t": 5.54,
+            "pct": 10.92
+          }
+        }
+      },
+      "M4_Sud_2022": {
+        "n_sales": 15322,
+        "n_treated": 3939,
+        "n_control": 11383,
+        "min_rel_year": -9,
+        "raw_treated_change_2021_22_to_2024_26_pct": -13.22,
+        "did_vs_early_baseline": {
+          "treated_x_anticipation_m3_m1": {
+            "coef": 0.0256,
+            "se": 0.0113,
+            "t": 2.26,
+            "pct": 2.59
+          },
+          "treated_x_post_opening": {
+            "coef": 0.0082,
+            "se": 0.013,
+            "t": 0.63,
+            "pct": 0.82
+          }
+        }
+      },
+      "M11_Est_2024": {
+        "n_sales": 27968,
+        "n_treated": 6801,
+        "n_control": 21167,
+        "min_rel_year": -11,
+        "raw_treated_change_2021_22_to_2024_26_pct": -5.09,
+        "did_vs_early_baseline": {
+          "treated_x_anticipation_m3_m1": {
+            "coef": 0.0246,
+            "se": 0.0114,
+            "t": 2.16,
+            "pct": 2.49
+          },
+          "treated_x_post_opening": {
+            "coef": 0.0621,
+            "se": 0.0121,
+            "t": 5.12,
+            "pct": 6.4
+          }
+        }
+      },
+      "M14_GPE_2024": {
+        "n_sales": 25778,
+        "n_treated": 4370,
+        "n_control": 21408,
+        "min_rel_year": -11,
+        "raw_treated_change_2021_22_to_2024_26_pct": -4.44,
+        "did_vs_early_baseline": {
+          "treated_x_anticipation_m3_m1": {
+            "coef": 0.0444,
+            "se": 0.012,
+            "t": 3.7,
+            "pct": 4.54
+          },
+          "treated_x_post_opening": {
+            "coef": 0.0828,
+            "se": 0.0146,
+            "t": 5.67,
+            "pct": 8.63
+          }
+        }
+      }
+    },
+    "cohort_event_study": [
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -7,
+        "coef": -0.0843,
+        "se": 0.0237,
+        "t": -3.55,
+        "pct": -8.08
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -6,
+        "coef": -0.0515,
+        "se": 0.0257,
+        "t": -2.0,
+        "pct": -5.02
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -5,
+        "coef": -0.0449,
+        "se": 0.0189,
+        "t": -2.37,
+        "pct": -4.39
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -3,
+        "coef": -0.0391,
+        "se": 0.0233,
+        "t": -1.68,
+        "pct": -3.84
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -2,
+        "coef": 0.0028,
+        "se": 0.0218,
+        "t": 0.13,
+        "pct": 0.28
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -1,
+        "coef": 0.0281,
+        "se": 0.0245,
+        "t": 1.15,
+        "pct": 2.85
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 0,
+        "coef": 0.0272,
+        "se": 0.0309,
+        "t": 0.88,
+        "pct": 2.75
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 1,
+        "coef": 0.053,
+        "se": 0.0211,
+        "t": 2.51,
+        "pct": 5.44
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 2,
+        "coef": 0.0718,
+        "se": 0.0229,
+        "t": 3.13,
+        "pct": 7.45
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 3,
+        "coef": 0.0728,
+        "se": 0.0233,
+        "t": 3.12,
+        "pct": 7.55
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 4,
+        "coef": 0.0835,
+        "se": 0.0193,
+        "t": 4.32,
+        "pct": 8.7
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": 5,
+        "coef": 0.0838,
+        "se": 0.0274,
+        "t": 3.06,
+        "pct": 8.74
+      },
+      {
+        "cohort": "M14_Nord_2020",
+        "rel_year": -4,
+        "coef": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "pct": 0.0
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -7,
+        "coef": -0.0239,
+        "se": 0.0184,
+        "t": -1.3,
+        "pct": -2.36
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -6,
+        "coef": 0.0011,
+        "se": 0.0149,
+        "t": 0.07,
+        "pct": 0.11
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -5,
+        "coef": -0.0044,
+        "se": 0.0174,
+        "t": -0.26,
+        "pct": -0.44
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -3,
+        "coef": 0.0018,
+        "se": 0.0239,
+        "t": 0.08,
+        "pct": 0.18
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -2,
+        "coef": 0.0341,
+        "se": 0.0189,
+        "t": 1.81,
+        "pct": 3.47
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -1,
+        "coef": 0.0263,
+        "se": 0.0176,
+        "t": 1.49,
+        "pct": 2.66
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": 0,
+        "coef": -0.0141,
+        "se": 0.0191,
+        "t": -0.74,
+        "pct": -1.4
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": 1,
+        "coef": 0.0065,
+        "se": 0.0229,
+        "t": 0.28,
+        "pct": 0.65
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": 2,
+        "coef": -0.0184,
+        "se": 0.02,
+        "t": -0.92,
+        "pct": -1.82
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": 3,
+        "coef": 0.031,
+        "se": 0.0207,
+        "t": 1.5,
+        "pct": 3.15
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": 4,
+        "coef": 0.0207,
+        "se": 0.0401,
+        "t": 0.52,
+        "pct": 2.1
+      },
+      {
+        "cohort": "M4_Sud_2022",
+        "rel_year": -4,
+        "coef": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "pct": 0.0
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -7,
+        "coef": -0.0341,
+        "se": 0.0159,
+        "t": -2.14,
+        "pct": -3.35
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -6,
+        "coef": -0.0056,
+        "se": 0.0159,
+        "t": -0.35,
+        "pct": -0.55
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -5,
+        "coef": 0.03,
+        "se": 0.0136,
+        "t": 2.2,
+        "pct": 3.05
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -3,
+        "coef": 0.0219,
+        "se": 0.0151,
+        "t": 1.46,
+        "pct": 2.22
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -2,
+        "coef": 0.0186,
+        "se": 0.0159,
+        "t": 1.17,
+        "pct": 1.88
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -1,
+        "coef": 0.0309,
+        "se": 0.0185,
+        "t": 1.67,
+        "pct": 3.14
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": 0,
+        "coef": 0.0613,
+        "se": 0.0155,
+        "t": 3.95,
+        "pct": 6.32
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": 1,
+        "coef": 0.06,
+        "se": 0.0157,
+        "t": 3.82,
+        "pct": 6.18
+      },
+      {
+        "cohort": "M11_Est_2024",
+        "rel_year": -4,
+        "coef": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "pct": 0.0
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -7,
+        "coef": 0.013,
+        "se": 0.0181,
+        "t": 0.72,
+        "pct": 1.31
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -6,
+        "coef": 0.0263,
+        "se": 0.0147,
+        "t": 1.79,
+        "pct": 2.67
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -5,
+        "coef": 0.0143,
+        "se": 0.017,
+        "t": 0.84,
+        "pct": 1.44
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -3,
+        "coef": 0.0438,
+        "se": 0.0224,
+        "t": 1.95,
+        "pct": 4.48
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -2,
+        "coef": 0.0459,
+        "se": 0.0177,
+        "t": 2.6,
+        "pct": 4.69
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -1,
+        "coef": 0.0729,
+        "se": 0.0191,
+        "t": 3.82,
+        "pct": 7.57
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": 0,
+        "coef": 0.0981,
+        "se": 0.0191,
+        "t": 5.13,
+        "pct": 10.31
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": 1,
+        "coef": 0.0828,
+        "se": 0.0173,
+        "t": 4.78,
+        "pct": 8.63
+      },
+      {
+        "cohort": "M14_GPE_2024",
+        "rel_year": -4,
+        "coef": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "pct": 0.0
+      }
+    ],
+    "inference_robustness": {
+      "pooled": [
+        {
+          "label": "Toutes stations (liste corrigée)",
+          "n_sales": 88754,
+          "n_stations": 18,
+          "anticipation_pct": 3.18,
+          "anticipation_t_station": 2.87,
+          "anticipation_p_wild_station": 0.0086,
+          "post_pct": 7.11,
+          "post_t_cell250": 7.99,
+          "post_t_station": 3.57,
+          "post_p_wild_station": 0.0024
+        },
+        {
+          "label": "+ tendance linéaire traités × cohorte (fenêtre entière)",
+          "n_sales": 88754,
+          "n_stations": 18,
+          "anticipation_pct": 0.91,
+          "anticipation_t_station": 0.64,
+          "anticipation_p_wild_station": 0.5391,
+          "post_pct": 2.16,
+          "post_t_cell250": 1.57,
+          "post_t_station": 0.94,
+          "post_p_wild_station": 0.3775
+        },
+        {
+          "label": "Sans Saint-Denis Pleyel (village olympique)",
+          "n_sales": 83250,
+          "n_stations": 17,
+          "anticipation_pct": 2.95,
+          "anticipation_t_station": 2.61,
+          "anticipation_p_wild_station": 0.0168,
+          "post_pct": 6.94,
+          "post_t_cell250": 7.66,
+          "post_t_station": 3.38,
+          "post_p_wild_station": 0.0042
+        },
+        {
+          "label": "Sans Pleyel + tendance linéaire",
+          "n_sales": 83250,
+          "n_stations": 17,
+          "anticipation_pct": 0.96,
+          "anticipation_t_station": 0.64,
+          "anticipation_p_wild_station": 0.5415,
+          "post_pct": 2.29,
+          "post_t_cell250": 1.59,
+          "post_t_station": 0.95,
+          "post_p_wild_station": 0.3659
+        },
+        {
+          "label": "Appartements seuls",
+          "n_sales": 77088,
+          "n_stations": 18,
+          "anticipation_pct": 3.07,
+          "anticipation_t_station": 2.5,
+          "anticipation_p_wild_station": 0.0204,
+          "post_pct": 7.21,
+          "post_t_cell250": 7.72,
+          "post_t_station": 3.38,
+          "post_p_wild_station": 0.0038
+        }
+      ],
+      "by_cohort": [
+        {
+          "label": "M14_Nord_2020",
+          "n_sales": 19686,
+          "n_stations": 3,
+          "anticipation_pct": 4.0,
+          "anticipation_t_station": 1.05,
+          "anticipation_p_wild_station": 0.3915,
+          "post_pct": 10.92,
+          "post_t_cell250": 5.54,
+          "post_t_station": 3.44,
+          "post_p_wild_station": 0.0656
+        },
+        {
+          "label": "M4_Sud_2022",
+          "n_sales": 15322,
+          "n_stations": 2,
+          "anticipation_pct": 2.59,
+          "anticipation_t_station": 1.2,
+          "anticipation_p_wild_station": 0.2408,
+          "post_pct": 0.82,
+          "post_t_cell250": 0.63,
+          "post_t_station": 0.27,
+          "post_p_wild_station": 0.7303
+        },
+        {
+          "label": "M11_Est_2024",
+          "n_sales": 27968,
+          "n_stations": 6,
+          "anticipation_pct": 2.49,
+          "anticipation_t_station": 1.15,
+          "anticipation_p_wild_station": 0.3065,
+          "post_pct": 6.4,
+          "post_t_cell250": 5.12,
+          "post_t_station": 2.25,
+          "post_p_wild_station": 0.0292
+        },
+        {
+          "label": "M14_GPE_2024",
+          "n_sales": 25778,
+          "n_stations": 7,
+          "anticipation_pct": 4.54,
+          "anticipation_t_station": 3.95,
+          "anticipation_p_wild_station": 0.0154,
+          "post_pct": 8.63,
+          "post_t_cell250": 5.67,
+          "post_t_station": 4.45,
+          "post_p_wild_station": 0.0468
+        }
+      ],
+      "event_study_station_clustered": [
+        {
+          "rel_year": -6,
+          "coef": -0.0199,
+          "se_station": 0.0179
+        },
+        {
+          "rel_year": -5,
+          "coef": -0.0026,
+          "se_station": 0.0123
+        },
+        {
+          "rel_year": -3,
+          "coef": 0.0043,
+          "se_station": 0.0138
+        },
+        {
+          "rel_year": -2,
+          "coef": 0.0202,
+          "se_station": 0.015
+        },
+        {
+          "rel_year": -1,
+          "coef": 0.036,
+          "se_station": 0.0142
+        },
+        {
+          "rel_year": 0,
+          "coef": 0.0413,
+          "se_station": 0.0195
+        },
+        {
+          "rel_year": 1,
+          "coef": 0.052,
+          "se_station": 0.0175
+        },
+        {
+          "rel_year": 2,
+          "coef": 0.0571,
+          "se_station": 0.0353
+        },
+        {
+          "rel_year": 3,
+          "coef": 0.0845,
+          "se_station": 0.0248
+        }
+      ],
+      "pretrend_extrapolation": {
+        "post_avg_raw_pct": 6.05,
+        "pre_k_-6_to_-4": {
+          "post_avg_minus_trend_pct": 0.16,
+          "se_log": 0.0606,
+          "t_station": 0.03,
+          "pre_slope_pct_per_year": 0.99
+        },
+        "pre_k_-6_to_-1": {
+          "post_avg_minus_trend_pct": 0.21,
+          "se_log": 0.0167,
+          "t_station": 0.13,
+          "pre_slope_pct_per_year": 1.01
+        }
+      }
+    }
+  }
+}

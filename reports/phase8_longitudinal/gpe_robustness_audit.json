@@ -1,0 +1,102 @@
+[
+ {
+  "label": "A. baseline Gemini (reproduction)",
+  "N": 80792,
+  "n_stations": 16,
+  "antic_pct": 2.49,
+  "post_pct": 5.23,
+  "t_post_cell": 6.23,
+  "t_post_station": 2.92,
+  "p_wild_station": 0.008
+ },
+ {
+  "label": "B. baseline + tendance linéaire traités×cohorte",
+  "N": 80792,
+  "n_stations": 16,
+  "antic_pct": 0.66,
+  "post_pct": 2.45,
+  "t_post_cell": 1.89,
+  "t_post_station": 0.95,
+  "p_wild_station": 0.373
+ },
+ {
+  "label": "C. stations corrigées (Villejuif 06/2024, +Porte de Clichy, +Maison Blanche)",
+  "N": 88754,
+  "n_stations": 18,
+  "antic_pct": 3.18,
+  "post_pct": 7.11,
+  "t_post_cell": 7.99,
+  "t_post_station": 3.57,
+  "p_wild_station": 0.002
+ },
+ {
+  "label": "D. C sans Pleyel (village olympique)",
+  "N": 83250,
+  "n_stations": 17,
+  "antic_pct": 2.95,
+  "post_pct": 6.94,
+  "t_post_cell": 7.66,
+  "t_post_station": 3.38,
+  "p_wild_station": 0.007
+ },
+ {
+  "label": "E. D + tendance linéaire",
+  "N": 83250,
+  "n_stations": 17,
+  "antic_pct": 0.96,
+  "post_pct": 2.29,
+  "t_post_cell": 1.59,
+  "t_post_station": 0.95,
+  "p_wild_station": 0.386
+ },
+ {
+  "label": "F. C appartements seuls",
+  "N": 77088,
+  "n_stations": 18,
+  "antic_pct": 3.07,
+  "post_pct": 7.21,
+  "t_post_cell": 7.72,
+  "t_post_station": 3.38,
+  "p_wild_station": 0.004
+ },
+ {
+  "label": "G. D cohorte M14_Nord_2020",
+  "N": 19686,
+  "n_stations": 3,
+  "antic_pct": 4.0,
+  "post_pct": 10.92,
+  "t_post_cell": 5.54,
+  "t_post_station": 3.44,
+  "p_wild_station": 0.153
+ },
+ {
+  "label": "G. D cohorte M4_Sud_2022",
+  "N": 15322,
+  "n_stations": 2,
+  "antic_pct": 2.59,
+  "post_pct": 0.82,
+  "t_post_cell": 0.63,
+  "t_post_station": 0.27,
+  "p_wild_station": 0.74
+ },
+ {
+  "label": "G. D cohorte M11_Est_2024",
+  "N": 27968,
+  "n_stations": 6,
+  "antic_pct": 2.49,
+  "post_pct": 6.4,
+  "t_post_cell": 5.12,
+  "t_post_station": 2.25,
+  "p_wild_station": 0.031
+ },
+ {
+  "label": "G. D cohorte M14_GPE_2024",
+  "N": 20274,
+  "n_stations": 6,
+  "antic_pct": 3.71,
+  "post_pct": 8.42,
+  "t_post_cell": 5.45,
+  "t_post_station": 3.15,
+  "p_wild_station": 0.119
+ }
+]
