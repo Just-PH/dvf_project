@@ -83,6 +83,7 @@ paths:
   reports_phase7: "reports/phase7_metropole"
   reports_phase8_longitudinal: "reports/phase8_longitudinal"
   reports_phase8_audit: "reports/phase8_audit"
+  reports_phase8c: "reports/phase8c_land_leverage"
 
 cleaning:
   # Filtrage économique minimal (sans fuite de données sur les prix de marché)

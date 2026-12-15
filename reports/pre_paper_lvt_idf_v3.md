@@ -247,6 +247,8 @@ Les terrains à bâtir suivent quasiment 1 pour 1 la capacité d'emprunt. Le mul
 
 Lecture : la baisse des prix est un choc d'actualisation et de crédit. Les loyers des baux en cours suivent l'inflation, par construction de l'IRL ; les loyers de relocation progressent un peu plus vite. Il s'agit d'un seul cycle, sans variation exogène : le constat est descriptif.
 
+**Test en coupe du *land leverage* (Phase 8C).** On utilise des ventes répétées observées, avec la part foncière communale mesurée avant le choc, sans le modèle `M3`. Pour les maisons, les communes où le sol pèse le plus surperforment pendant la hausse de la capacité d'emprunt (2014–2021), puis baissent davantage pendant le choc de taux (Δθ = −0,10 par unité de part foncière, t ≈ 4). C'est la prédiction de Bostic et al. (2007) et de Bourassa et al. (2011), vérifiée sur prix observés et non imposée par construction. Pour les appartements de la petite couronne et de Paris, la sous-performance des zones à forte part foncière commence en 2020 (effet Covid) et ne s'accentue pas pendant le choc de taux. Il s'agit d'un seul cycle, sans choc de taux exogène : le résultat est descriptif mais non mécanique.
+
 **Conséquence de design.** Une taxe à taux fixe sur la valeur vénale du sol transmet le cycle de taux au budget local (assiette TAB −16 % entre 2022 et 2025). Un produit voté puis réparti selon la valeur relative $\phi_{i,t} = \log P_{L,it} - \gamma_t$ neutralise ce cycle tout en conservant les écarts de valeur entre parcelles. C'est la logique des taux ajustés au produit des impôts fonciers américains, et celle des valeurs locatives cadastrales.
 
 ### 3. Capitalisation des nouvelles stations de métro (2020–2024)
